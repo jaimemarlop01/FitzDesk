@@ -27,6 +27,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 
 import { join, resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { notifyOferta } from './notifier.js';
+import { GROQ_MODEL } from './groqConfig.js';
 
 const __dirname   = dirname(fileURLToPath(import.meta.url));
 const CONTENT_DIR = resolve(__dirname, '../src/content/articulos');
@@ -108,8 +109,9 @@ No incluyas el aviso de oferta ni el aviso de afiliado, se añaden automáticame
 PARÁMETROS: 250-400 palabras en total. Nunca inventes un precio, descuento o dato que no se te haya dado. Si el descuento no se especifica, no menciones ningún porcentaje concreto.`;
 
   const completion = await getClient().chat.completions.create({
-    model: 'llama-3.3-70b-versatile',
-    max_tokens: 1200,
+    model: GROQ_MODEL,
+    max_tokens: 4000,
+    reasoning_effort: 'low',
     messages: [{ role: 'user', content: prompt }],
   });
 

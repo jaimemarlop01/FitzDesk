@@ -7,6 +7,7 @@
 
 import 'dotenv/config';
 import Groq from 'groq-sdk';
+import { GROQ_MODEL } from './groqConfig.js';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { join, resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -124,8 +125,9 @@ Después desarrolla las 3 diferencias más importantes con subsecciones H3.
 PARÁMETROS: 800-1.100 palabras. Sin puntuación numérica en ningún momento. Tabla comparativa bien formateada.`;
 
   const completion = await client.chat.completions.create({
-    model: 'llama-3.3-70b-versatile',
-    max_tokens: 2800,
+    model: GROQ_MODEL,
+    max_tokens: 5600,
+    reasoning_effort: 'low',
     messages: [{ role: 'user', content: prompt }],
   });
 

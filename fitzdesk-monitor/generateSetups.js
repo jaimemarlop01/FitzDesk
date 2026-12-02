@@ -4,6 +4,7 @@
  */
 import 'dotenv/config';
 import Groq from 'groq-sdk';
+import { GROQ_MODEL } from './groqConfig.js';
 import { writeFileSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -307,8 +308,9 @@ async function generate(config) {
   console.log('   Llamando a Groq...');
 
   const completion = await client.chat.completions.create({
-    model: 'llama-3.3-70b-versatile',
-    max_tokens: 3200,
+    model: GROQ_MODEL,
+    max_tokens: 6400,
+    reasoning_effort: 'low',
     messages: [{ role: 'user', content: config.prompt }],
   });
 

@@ -16,7 +16,7 @@ import {
 import {
   logInfo, logSuccess, logWarn, logError, notifyDraft, notifySummary, notifyDailySummary,
   notifyPublicationReminder, notifyLaunchReminder, notifyOferta, notifyOfertaPendienteRevision,
-  notifyOfertaPublicada,
+  notifyOfertaPublicada, notifyErrorBorrador,
 } from './notifier.js';
 import { findProductImage, downloadProductImage } from './imageSearch.js';
 import { findAndDownloadImage } from './imageCollector.js';
@@ -572,7 +572,12 @@ async function runCheck() {
         }
       } catch (err) {
         logError(`Error generando borrador para "${itemTitle}": ${err.message}`);
-        markProcessed(id, { url: itemUrl, titleHash });
+        // Sin markProcessed → se reintentará en el próximo ciclo (igual que el límite de tokens)
+        try {
+          await notifyErrorBorrador({ titulo: itemTitle, error: err.message });
+        } catch (notifyErr) {
+          logError(`  ✗ Error enviando notificación Discord: ${notifyErr.message}`);
+        }
       }
 
       // Pausa entre llamadas a la API
