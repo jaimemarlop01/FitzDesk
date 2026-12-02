@@ -478,6 +478,26 @@ export async function notifyOfertaPendienteRevision({ titulo, slug, precio_ofert
   logSuccess(`⏳ Oferta en cola de revisión manual: "${titulo}" (${motivo})`);
 }
 
+// ─────────────────────────────────────────────
+// Error al generar borrador (fallo en la API de Groq)
+// ─────────────────────────────────────────────
+
+export async function notifyErrorBorrador({ titulo, error }) {
+  await discordPost({
+    embeds: [{
+      title: '❌ Error generando borrador',
+      color: 0xEF4444,
+      fields: [
+        { name: '📰 Noticia', value: titulo.slice(0, 200), inline: false },
+        { name: '⚠️ Error de la API de Groq', value: String(error).slice(0, 1024), inline: false },
+        { name: 'ℹ️ Estado', value: 'El artículo no se ha procesado — se reintentará en el próximo ciclo.', inline: false },
+      ],
+      footer: { text: `FitzDesk Monitor • ${timestamp()}` },
+    }],
+  });
+  logError(`❌ Error generando borrador para "${titulo}": ${error}`);
+}
+
 /** Publicación automática de una oferta (sin pasar por el calendario). */
 export async function notifyOfertaPublicada({ titulo, slug, url, precio_oferta, precio_normal, descuento }) {
   const fields = [

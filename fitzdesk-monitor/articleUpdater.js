@@ -11,6 +11,7 @@
 
 import 'dotenv/config';
 import Groq from 'groq-sdk';
+import { GROQ_MODEL } from './groqConfig.js';
 import { readFileSync, writeFileSync, readdirSync } from 'fs';
 import { join, resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -95,8 +96,9 @@ REGLAS:
 - Devuelve SOLO el JSON, sin texto adicional, sin bloques de código markdown`;
 
   const completion = await client.chat.completions.create({
-    model: 'llama-3.3-70b-versatile',
-    max_tokens: 1200,
+    model: GROQ_MODEL,
+    max_tokens: 4000,
+    reasoning_effort: 'low',
     messages: [{ role: 'user', content: prompt }],
   });
 
@@ -218,8 +220,9 @@ TEXTO ORIGINAL:
 ${body}`;
 
   const completion = await client.chat.completions.create({
-    model: 'llama-3.3-70b-versatile',
-    max_tokens: 1600,
+    model: GROQ_MODEL,
+    max_tokens: 4000,
+    reasoning_effort: 'low',
     messages: [{ role: 'user', content: prompt }],
   });
 
@@ -376,8 +379,9 @@ Genera SOLO esta sección en Markdown (máximo 200 palabras):
 2 párrafos comparando el modelo analizado con el nuevo. Usa expresiones como "Según sus especificaciones..." o "Sobre el papel...". Recomienda cuándo quedarse con el modelo analizado y cuándo merece la pena el salto. Sin inventar pruebas realizadas.`;
 
   const completion = await client.chat.completions.create({
-    model: 'llama-3.3-70b-versatile',
-    max_tokens: 500,
+    model: GROQ_MODEL,
+    max_tokens: 4000,
+    reasoning_effort: 'low',
     messages: [{ role: 'user', content: prompt }],
   });
 

@@ -13,6 +13,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 import Groq from 'groq-sdk';
+import { GROQ_MODEL } from './groqConfig.js';
 
 const __dirname    = path.dirname(fileURLToPath(import.meta.url));
 const ARTICLES_DIR = path.join(__dirname, '..', 'src', 'content', 'articulos');
@@ -252,7 +253,7 @@ function esErrorDeRedTransitorio(mensaje) {
 // de Groq no es accesible desde el runner.
 let _groqCircuitOpen = false;
 
-export async function callGroq(prompt, maxTokens = 600, intentos = 3) {
+export async function callGroq(prompt, maxTokens = 4000, intentos = 3) {
   if (!groqClient) throw new Error('GROQ_API_KEY no configurada');
   if (_groqCircuitOpen) throw new Error('Groq no disponible (circuit breaker activo — todos los reintentos previos fallaron por red)');
 
@@ -261,9 +262,10 @@ export async function callGroq(prompt, maxTokens = 600, intentos = 3) {
   for (let intento = 1; intento <= intentos; intento++) {
     try {
       const completion = await groqClient.chat.completions.create({
-        model:      'llama-3.3-70b-versatile',
-        max_tokens: maxTokens,
-        messages:   [{ role: 'user', content: prompt }],
+        model:            GROQ_MODEL,
+        max_tokens:       Math.max(maxTokens, 4000),
+        reasoning_effort: 'low',
+        messages:         [{ role: 'user', content: prompt }],
       });
       const text = completion.choices[0]?.message?.content?.trim();
       if (!text) throw new Error('Groq no devolvió contenido');

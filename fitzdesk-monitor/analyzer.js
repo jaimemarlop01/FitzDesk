@@ -1,4 +1,5 @@
 import Groq from 'groq-sdk';
+import { GROQ_MODEL } from './groqConfig.js';
 import { parse as parseHtml } from 'node-html-parser';
 import { logInfo, logWarn } from './notifier.js';
 
@@ -260,8 +261,9 @@ INSTRUCCIONES PARA LOS CAMPOS DE INSTAGRAM EN EL FRONTMATTER:
 - instagram_contras_frases: Exactamente 3 frases, en el mismo orden que los bullets de "## Lo mejorable". Mismas reglas: impacto real, máximo 8 palabras, tono cercano, sin repetir palabras del bullet.`;
 
   const completion = await client.chat.completions.create({
-    model: 'llama-3.3-70b-versatile',
-    max_tokens: 2000,
+    model: GROQ_MODEL,
+    max_tokens: 6000,
+    reasoning_effort: 'low',
     messages: [{ role: 'user', content: prompt }],
   });
 

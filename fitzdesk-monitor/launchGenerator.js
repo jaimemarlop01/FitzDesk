@@ -10,6 +10,7 @@ import Groq from 'groq-sdk';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { join, resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { GROQ_MODEL } from './groqConfig.js';
 
 const __dirname   = dirname(fileURLToPath(import.meta.url));
 const CONTENT_DIR = resolve(__dirname, '../src/content/articulos');
@@ -100,8 +101,9 @@ Recomendación honesta: ¿merece la pena esperar o es mejor comprar una alternat
 PARÁMETROS: 600-900 palabras. Distingue siempre entre información confirmada y especulativa. Sin enlace de afiliado. Sin puntuación numérica. Tono de anticipación sin hype exagerado.`;
 
   const completion = await client.chat.completions.create({
-    model: 'llama-3.3-70b-versatile',
-    max_tokens: 2000,
+    model: GROQ_MODEL,
+    max_tokens: 4000,
+    reasoning_effort: 'low',
     messages: [{ role: 'user', content: prompt }],
   });
 

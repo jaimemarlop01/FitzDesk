@@ -7,6 +7,7 @@
 
 import 'dotenv/config';
 import Groq from 'groq-sdk';
+import { GROQ_MODEL } from './groqConfig.js';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { join, resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -134,8 +135,9 @@ Veredicto de Fitz en primera persona sobre el setup completo. Qué le gusta del 
 PARÁMETROS: 1.000-1.400 palabras. Tabla de resumen obligatoria siempre al principio. Sección de mejoras y alternativas obligatorias.`;
 
   const completion = await client.chat.completions.create({
-    model: 'llama-3.3-70b-versatile',
-    max_tokens: 3200,
+    model: GROQ_MODEL,
+    max_tokens: 6400,
+    reasoning_effort: 'low',
     messages: [{ role: 'user', content: prompt }],
   });
 
