@@ -1,5 +1,5 @@
 {
-  "generado": "2026-09-17",
+  "generado": "2026-12-07",
   "publicaciones": [
     {
       "fecha": "2026-06-14",
@@ -417,16 +417,6 @@
       "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00. ⚠️ imagen_placeholder: true — ejecutar imageCollector antes de publicar"
     },
     {
-      "fecha": "2026-09-29",
-      "diaSemana": "martes",
-      "slug": "borrador-razer-pro-click-mini-analisis",
-      "titulo": "Razer Pro Click Mini: el ratón profesional compacto de Razer",
-      "categoria": "ratones",
-      "prioridad": "ALTA",
-      "tipo": "analisis",
-      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00. ⚠️ imagen_placeholder: true — ejecutar imageCollector antes de publicar"
-    },
-    {
       "fecha": "2026-10-01",
       "diaSemana": "jueves",
       "slug": "borrador-keychron-q1-pro-analisis",
@@ -627,16 +617,6 @@
       "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
     },
     {
-      "fecha": "2026-12-01",
-      "diaSemana": "martes",
-      "slug": "borrador-thinkpad-x1-carbon-gen13-analisis",
-      "titulo": "Lenovo ThinkPad X1 Carbon Gen 13: el ultrabook empresarial más refinado",
-      "categoria": "portatiles",
-      "prioridad": "ALTA",
-      "tipo": "analisis",
-      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
-    },
-    {
       "fecha": "2026-12-03",
       "diaSemana": "jueves",
       "slug": "borrador-asus-proart-pa278cgv-analisis",
@@ -691,6 +671,156 @@
       "diaSemana": "domingo",
       "slug": "borrador-mejores-perifericos-teletrabajo-2026",
       "titulo": "Los mejores periféricos de teletrabajo de 2026: el resumen definitivo del año",
+      "categoria": "setups",
+      "prioridad": "ALTA",
+      "tipo": "guia",
+      "nota": "Sin restricción de horario — publica cuando estés listo"
+    },
+    {
+      "fecha": "2026-12-22",
+      "diaSemana": "martes",
+      "slug": "borrador-logitech-mx-master-4-analisis",
+      "titulo": "Logitech MX Master 4: háptica y Actions Ring para trabajar mejor",
+      "categoria": "ratones",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2026-12-24",
+      "diaSemana": "jueves",
+      "slug": "borrador-benq-rd280u-analisis",
+      "titulo": "BenQ RD280U: monitor 3:2 de 28,2\" pensado para programar",
+      "categoria": "monitores",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2026-12-29",
+      "diaSemana": "martes",
+      "slug": "borrador-logitech-wave-keys-analisis",
+      "titulo": "Logitech Wave Keys: el teclado ergonómico para empezar sin sufrir",
+      "categoria": "teclados",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2026-12-31",
+      "diaSemana": "jueves",
+      "slug": "borrador-logitech-mx-brio-analisis",
+      "titulo": "Logitech MX Brio: webcam 4K premium para videollamadas exigentes",
+      "categoria": "setups",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2027-01-03",
+      "diaSemana": "domingo",
+      "slug": "borrador-teclado-ergonomico-teletrabajo-merece-la-pena",
+      "titulo": "Teclado ergonómico para teletrabajo: ¿merece la pena?",
+      "categoria": "teclados",
+      "prioridad": "ALTA",
+      "tipo": "guia",
+      "nota": "Sin restricción de horario — publica cuando estés listo"
+    },
+    {
+      "fecha": "2027-01-05",
+      "diaSemana": "martes",
+      "slug": "borrador-macbook-air-m5-analisis",
+      "titulo": "MacBook Air M5 (13\"): el portátil silencioso para toda la jornada",
+      "categoria": "portatiles",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2027-01-07",
+      "diaSemana": "jueves",
+      "slug": "borrador-jabra-evolve2-65-flex-analisis",
+      "titulo": "Jabra Evolve2 65 Flex: auriculares plegables con ANC para la oficina",
+      "categoria": "setups",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2027-01-12",
+      "diaSemana": "martes",
+      "slug": "borrador-keychron-k3-max-analisis",
+      "titulo": "Keychron K3 Max: mecánico inalámbrico de perfil bajo para trabajar",
+      "categoria": "teclados",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2027-01-14",
+      "diaSemana": "jueves",
+      "slug": "borrador-sony-wh-1000xm6-analisis",
+      "titulo": "Sony WH-1000XM6: cancelación de ruido de referencia para concentrarse",
+      "categoria": "setups",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2027-01-17",
+      "diaSemana": "domingo",
+      "slug": "borrador-auriculares-teletrabajo-guia-2027",
+      "titulo": "Auriculares para teletrabajo: con cable, inalámbricos o con ANC",
+      "categoria": "setups",
+      "prioridad": "ALTA",
+      "tipo": "guia",
+      "nota": "Sin restricción de horario — publica cuando estés listo"
+    },
+    {
+      "fecha": "2027-01-19",
+      "diaSemana": "martes",
+      "slug": "borrador-dell-ultrasharp-u2724de-analisis",
+      "titulo": "Dell UltraSharp U2724DE: QHD 120 Hz con hub Thunderbolt 4",
+      "categoria": "monitores",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2027-01-21",
+      "diaSemana": "jueves",
+      "slug": "borrador-elgato-wave-3-mk2-analisis",
+      "titulo": "Elgato Wave:3 MK.2: micrófono USB con DSP para videollamadas",
+      "categoria": "setups",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2027-01-26",
+      "diaSemana": "martes",
+      "slug": "borrador-logitech-pebble-mouse-2-m350s-analisis",
+      "titulo": "Logitech Pebble Mouse 2 M350s: ratón silencioso por menos de 20€",
+      "categoria": "ratones",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2027-01-28",
+      "diaSemana": "jueves",
+      "slug": "borrador-insta360-link-2-analisis",
+      "titulo": "Insta360 Link 2: webcam 4K con gimbal y seguimiento por IA",
+      "categoria": "setups",
+      "prioridad": "ALTA",
+      "tipo": "analisis",
+      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+    },
+    {
+      "fecha": "2027-01-31",
+      "diaSemana": "domingo",
+      "slug": "borrador-webcam-microfono-videollamadas-teletrabajo",
+      "titulo": "Webcam y micrófono para videollamadas: qué necesitas de verdad",
       "categoria": "setups",
       "prioridad": "ALTA",
       "tipo": "guia",

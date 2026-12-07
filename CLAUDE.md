@@ -279,7 +279,7 @@ Objetivos:
 - Última revisión: 2026-12-07
 - Borradores pendientes: 9 (8 listos + ADATA bloqueado a propósito) — tras las publicaciones del 07/12 quedan 5 con fecha (08/12–20/12)
 - Listos para publicar: 8
-- **⚠️ 0 borradores útiles después del 20/12/2026** — el martes 22/12 es el primer día sin contenido. Lanzar búsqueda de productos ya
+- **15 borradores nuevos 2026-12-07** (búsqueda de productos + generación con 3 agentes, verificados y calendarizados 22/12–31/01): logitech-mx-master-4 (120€), benq-rd280u (599€ — confirmado el 07/12 en PcComponentes, venta directa, y MediaMarkt), logitech-wave-keys (69,99€), logitech-mx-brio (189,50€ verificado 07/12), guía teclado-ergonomico-teletrabajo-merece-la-pena, macbook-air-m5 (1.329€ PcComponentes, venta directa, 16GB/512GB/GPU 8 núcleos; Apple oficial desde 1.199€; sin cargador en la caja según la ficha — sustituyó al M4, que era la generación anterior y estaba sin stock), jabra-evolve2-65-flex (268,94€ sin base, vendedor externo PcComponentes; 314,74€ con base de carga vendido por PcComponentes — verificado 07/12), keychron-k3-max (124,99€, sin stock en PcComponentes), sony-wh-1000xm6 (349€ MediaMarkt; ~371€ PcComponentes venta directa, negro — verificado 07/12), guía auriculares-teletrabajo-guia-2027, dell-ultrasharp-u2724de (414€ Alternate en stock — confirmado el 07/12; en PcComponentes solo hay marketplace a 573,76€ y una ficha 410; la ficha de Dell España ya no existe → revisar disponibilidad antes del 19/01), elgato-wave-3-mk2 (169€), logitech-pebble-mouse-2-m350s (18,98€), insta360-link-2 (228,99€), guía webcam-microfono-videollamadas-teletrabajo. Inicio de las categorías de Fase 2 (webcams, micrófonos, auriculares ANC) dentro de `setups`. Calendario cubierto hasta el 31/01/2027 — nueva búsqueda de productos a mediados de enero
 - **Revisión 2026-12-07**: guía `mejores-perifericos-teletrabajo-2026` con descripción recortada (163→143 caracteres); `borrador-asus-vivobook-15-oferta` descartado (oferta de Prime Day de junio caducada, eliminados .md e imágenes); `lenovo-ideapad-5-pro-analisis` publicado con `fecha` corregida de 2026-10-13 a 2026-12-07 (`auto-publisher.js --process` no actualiza el campo `fecha` — revisar la fecha del frontmatter de borradores que se publiquen con retraso)
 - Última ejecución de completar-borradores: 2026-09-17
 - Borradores descartados: 0
@@ -572,7 +572,7 @@ De esos 14, **4 se conservaron y completaron** (traídos a `develop` con frontma
 - Ritmo: Domingo c/2 semanas (guía/comparativa) · Martes y jueves (análisis/lanzamiento, 9:00–14:00 — hora exacta no garantizada por retrasos de cola en GitHub Actions, ver nota 2026-06-18)
 - Calendario generado: 2026-09-17 (66 entradas)
 - Próxima publicación: 2026-12-08 — logitech-signature-m650-large-analisis (martes); luego k8-max 10/12, dell-s2722dc 15/12, microsoft-bluetooth-desktop 17/12, guía mejores-perifericos 20/12
-- Semanas de contenido disponibles: ~2 (hasta 2026-12-20) — **calendario vacío desde el 22/12**
+- Semanas de contenido disponibles: ~8 (hasta 2027-01-31) — 15 entradas añadidas el 2026-12-07 (12 análisis mar/jue 22/12–28/01 + guías 03/01, 17/01, 31/01). Calendario: 81 entradas
 - Borradores listos para publicar: 10 análisis/lanzamientos + 4 guías/comparativas pendientes
 - Borradores incompletos (no planificados): 0
 - Sin programar: ninguno
