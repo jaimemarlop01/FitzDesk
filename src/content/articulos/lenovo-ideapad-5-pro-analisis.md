@@ -2,7 +2,7 @@
 title: "Lenovo IdeaPad 5 Pro 14: pantalla 2.8K para el teletrabajador exigente"
 slug: "lenovo-ideapad-5-pro-analisis"
 categoria: "portatiles"
-fecha: "2026-10-13"
+fecha: "2026-12-07"
 descripcion: "Lenovo IdeaPad 5 Pro 14: pantalla OLED 2.8K 90 Hz, Ryzen 7, batería de 10 horas y diseño delgado. ¿Es el portátil del año en su rango de precio?"
 imagen: "/images/articulos/lenovo-ideapad-5-pro-analisis.webp"
 imagen_thumb: "/images/articulos/lenovo-ideapad-5-pro-analisis-thumb.webp"
