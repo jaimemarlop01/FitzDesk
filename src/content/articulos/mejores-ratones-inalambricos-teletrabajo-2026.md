@@ -28,7 +28,7 @@ Esta guía recoge los mejores ratones inalámbricos para teletrabajo que hemos a
 | [Logitech Signature M650](/articulo/logitech-signature-m650-analisis) | ~40€ | Logi Bolt / Bluetooth | 7.8/10 |
 | [Logitech Signature M750](/articulo/logitech-signature-m750-analisis) | ~45€ | Logi Bolt / Bluetooth | 7.8/10 |
 | [Logitech MX Anywhere 3S](/articulo/logitech-mx-anywhere-3s-analisis) | ~60€ | Logi Bolt / Bluetooth | 8.6/10 |
-| [Razer Pro Click Mini](/articulo/razer-pro-click-mini-analisis) | ~60€ | HyperSpeed / Bluetooth | 8.0/10 |
+| Razer Pro Click Mini | ~91€ (sin stock en diciembre de 2026) | HyperSpeed / Bluetooth | 8.0/10 |
 | [Logitech MX Master 3S](/articulo/logitech-mx-master-3s-analisis) | ~100€ | Logi Bolt / Bluetooth | 9.2/10 |
 
 ---

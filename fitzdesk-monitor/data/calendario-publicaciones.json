@@ -417,16 +417,6 @@
       "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00. ⚠️ imagen_placeholder: true — ejecutar imageCollector antes de publicar"
     },
     {
-      "fecha": "2026-09-29",
-      "diaSemana": "martes",
-      "slug": "borrador-razer-pro-click-mini-analisis",
-      "titulo": "Razer Pro Click Mini: el ratón profesional compacto de Razer",
-      "categoria": "ratones",
-      "prioridad": "ALTA",
-      "tipo": "analisis",
-      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00. ⚠️ imagen_placeholder: true — ejecutar imageCollector antes de publicar"
-    },
-    {
       "fecha": "2026-10-01",
       "diaSemana": "jueves",
       "slug": "borrador-keychron-q1-pro-analisis",
@@ -622,16 +612,6 @@
       "slug": "borrador-logitech-g515-tkl-analisis",
       "titulo": "Logitech G515 TKL Lightspeed: mecánico de perfil bajo para teletrabajo",
       "categoria": "teclados",
-      "prioridad": "ALTA",
-      "tipo": "analisis",
-      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
-    },
-    {
-      "fecha": "2026-12-01",
-      "diaSemana": "martes",
-      "slug": "borrador-thinkpad-x1-carbon-gen13-analisis",
-      "titulo": "Lenovo ThinkPad X1 Carbon Gen 13: el ultrabook empresarial más refinado",
-      "categoria": "portatiles",
       "prioridad": "ALTA",
       "tipo": "analisis",
       "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"

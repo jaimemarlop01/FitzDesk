@@ -3,29 +3,29 @@ title: "ASUS ProArt PA278CGV: monitor con certificación de color profesional"
 slug: "asus-proart-pa278cgv-analisis"
 categoria: "monitores"
 fecha: "2026-12-03"
-descripcion: "ASUS ProArt PA278CGV: IPS 27\" QHD, 99% AdobeRGB, Delta E < 2 de fábrica y USB-C 90W. Certificación de color profesional a precio razonable."
+descripcion: "ASUS ProArt PA278CGV: IPS 27\" QHD a 144 Hz, 95% DCI-P3, Delta E < 2 de fábrica con Calman Verified y USB-C 90W para el teletrabajo creativo."
 imagen: "/images/articulos/asus-proart-pa278cgv-analisis.webp"
 imagen_thumb: "/images/articulos/asus-proart-pa278cgv-analisis-thumb.webp"
-puntuacion: 8.5
+puntuacion: 8.0
 criterios:
-  calidad_imagen: 9.5
+  calidad_imagen: 9.0
   ergonomia_soporte: 9.0
   conectividad: 8.5
   cuidado_ocular: 8.0
-  calidad_precio: 8.0
-precio: "349€"
-enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=asus+proart+pa278cgv"
+  calidad_precio: 7.0
+precio: "390€"
+enlace_afiliado: "https://www.pccomponentes.com/asus-proart-display-pa278cgv-27-led-ips-qhd-144hz-freesync-premium-usb-c"
 tiempo_lectura: "7 min"
 tipo: "analisis"
 borrador: true
 keyword_principal: "ASUS ProArt PA278CGV monitor profesional"
 keywords_secundarias:
-  - "monitor QHD AdobeRGB calibrado"
+  - "monitor QHD DCI-P3 calibrado"
   - "monitor profesional color teletrabajo"
   - "ASUS ProArt 27 pulgadas USB-C"
 ---
 
-La mayoría de los monitores de teletrabajo están optimizados para el trabajo de oficina estándar: resolución alta, buen brillo, soporte ergonómico. El ASUS ProArt PA278CGV está optimizado para algo más específico: color preciso certificado, con una cobertura AdobeRGB del 99% y calibración de fábrica a Delta E < 2. Eso lo convierte en el monitor de referencia para el teletrabajador que también es fotógrafo, diseñador gráfico o trabaja con materiales visuales donde el color tiene que ser exacto.
+La mayoría de los monitores de teletrabajo están optimizados para el trabajo de oficina estándar: resolución alta, buen brillo, soporte ergonómico. El ASUS ProArt PA278CGV está optimizado para algo más específico: color preciso certificado, con una cobertura del 95% DCI-P3 y del 100% sRGB, calibración de fábrica a Delta E < 2 y certificación Calman Verified. Eso lo convierte en una opción muy sólida para el teletrabajador que también es fotógrafo, diseñador gráfico o trabaja con materiales visuales donde el color tiene que ser fiable.
 
 A diferencia de los monitores ProArt de gama alta (que pueden superar los 600-800€), el PA278CGV está diseñado para ser la entrada accesible al color profesional, sin sacrificar las características de conectividad y ergonomía que se necesitan en un setup de teletrabajo.
 
@@ -33,60 +33,60 @@ A diferencia de los monitores ProArt de gama alta (que pueden superar los 600-80
 
 ## Características técnicas explicadas
 
-El panel IPS Wide Gamut de 27 pulgadas tiene una resolución QHD (2560×1440) a 165 Hz, 99% de cobertura AdobeRGB y 98% de DCI-P3. Cada unidad viene calibrada de fábrica con un informe de calibración individual que garantiza una desviación de color (Delta E) inferior a 2, el umbral por debajo del cual las diferencias de color no son perceptibles para el ojo humano.
+El panel IPS de 27 pulgadas tiene una resolución QHD (2560×1440) a 144 Hz con FreeSync Premium, 5 ms de respuesta (GtG), 350 nits de brillo típico y certificación VESA DisplayHDR 400. Cubre el 95% del espacio DCI-P3 y el 100% de sRGB/Rec. 709. Cada unidad viene calibrada de fábrica, con certificación Calman Verified e informe de precalibración incluido en la caja, para una desviación de color (Delta E) inferior a 2, el umbral por debajo del cual las diferencias de color apenas son perceptibles para el ojo humano.
 
-Además de AdobeRGB y DCI-P3, el PA278CGV cubre el 100% de sRGB, BT.709 y BT.2020. Los modos de emulación de espacio de color (ProArt Palette) permiten cambiar entre los distintos perfiles calibrados directamente desde el OSD del monitor o desde el software ProArt Creator Hub (Windows/macOS).
+Los modos predefinidos de ProArt (sRGB, DCI-P3, Adobe RGB, Rec. 709, entre otros) se seleccionan desde el OSD del monitor, y la función ProArt Palette permite ajustar tono, temperatura de color, gamma y escala de grises. Ojo a un matiz: ASUS ofrece un modo Adobe RGB, pero no publica ningún porcentaje de cobertura de ese espacio, así que no conviene darlo por cubierto al completo.
 
-El soporte ergonómico ajusta la altura (150 mm), la inclinación (de -5° a +23°), la rotación horizontal (±90°, con modo retrato) y la orientación. La conectividad incluye USB-C con Power Delivery a 90 W, DisplayPort 1.4 (para las 165 Hz en QHD), HDMI 2.0, cuatro puertos USB-A 3.2, un puerto USB-B y un USB-C adicional para el hub.
+El soporte ergonómico ajusta la altura (150 mm), la inclinación (de -5° a +35°), el giro horizontal (±45°) y el pivote (±90°, con modo retrato). La conectividad incluye USB-C con DisplayPort Alt Mode y Power Delivery a 90 W, DisplayPort 1.4, dos HDMI 2.0, un hub con cuatro puertos USB-A 3.2 Gen 1 y salida de auriculares. Incorpora además dos altavoces de 2 W y certificaciones TÜV Low Blue Light y Flicker-free.
 
 ---
 
 ## Lo mejor
 
-- **99% AdobeRGB calibrado de fábrica**: el diferencial del modelo; color profesional verificado por unidad, sin calibración adicional
-- **Múltiples espacios de color**: cubre sRGB, AdobeRGB, DCI-P3, BT.709 y BT.2020; un monitor para cualquier tipo de contenido
-- **USB-C 90W**: carga a plena velocidad para la mayoría de los portátiles, incluido MacBook Pro de 14"
-- **165 Hz en QHD**: inusual en un monitor profesional de color; permite fluidez en la interfaz gráfica sin sacrificar la precisión
-- **Soporte ergonómico completo**: altura, inclinación, pivote y rotación; apto para formato retrato
+- **Calibrado de fábrica con Calman Verified**: Delta E < 2 e informe de precalibración en la caja; color fiable sin calibración adicional
+- **95% DCI-P3 y 100% sRGB**: gama amplia para contenido web, vídeo y fotografía digital, con modos predefinidos para cada espacio de color
+- **USB-C 90W**: vídeo, datos y carga por un solo cable para la mayoría de los portátiles
+- **144 Hz en QHD**: inusual en un monitor profesional de color; permite fluidez en la interfaz gráfica sin sacrificar la precisión
+- **Soporte ergonómico completo**: altura, inclinación, giro y pivote; apto para formato retrato
 
 ## Lo mejorable
 
-- **Precio de ~349€**: más caro que alternativas de productividad general como el AOC U27P2A o el Dell S2722QC; el precio extra se paga por la precisión de color
+- **Precio de 390€**: unos 110€ más que su hermano ASUS ProArt PA278CV (279€), también QHD, calibrado y con USB-C 90W; la diferencia se paga por los 144 Hz (frente a 75 Hz), la gama DCI-P3 más amplia y el HDR400
 - **Resolución QHD en vez de 4K**: a 27 pulgadas, QHD (2560×1440) tiene una densidad de 109 ppi, suficiente para productividad pero inferior a los 163 ppi de los monitores 4K de 27"; para edición de fotografías publicadas en web, QHD puede ser suficiente; para trabajo con resoluciones muy altas, considerar 4K
-- **Software ProArt Creator Hub**: funciona bien pero es más pesado que las aplicaciones de ajuste de monitor simples
+- **Sin cifra de cobertura Adobe RGB**: ASUS solo publica el 95% DCI-P3; para flujos de impresión que dependen de Adobe RGB, conviene mirar un modelo con esa cobertura certificada
 
 ---
 
 ## ¿Para quién es ideal?
 
-**Encaja perfectamente con:** fotógrafos, diseñadores gráficos, ilustradores o editores de vídeo que trabajan desde casa y necesitan que el color en la pantalla sea fiable, teletrabajadores con flujos de trabajo visuales que incluyen entrega de material a clientes o imprenta donde el color debe ser exacto.
+**Encaja perfectamente con:** fotógrafos, diseñadores gráficos, ilustradores o editores de vídeo que trabajan desde casa y necesitan que el color en la pantalla sea fiable, teletrabajadores con flujos de trabajo visuales que incluyen entrega de material digital a clientes donde el color tiene que cuadrar.
 
-**Busca otra opción si:** no tienes flujos de trabajo de color exigentes (el AOC U27P2A a 279€ o el LG 27UP850N-W a ~360€ son mejores opciones para productividad general), si prefieres 4K a QHD (el LG 27UP850N-W o el ASUS ProArt PA279CRV son opciones 4K profesionales a mayor precio).
+**Busca otra opción si:** no tienes flujos de trabajo de color exigentes (el AOC U27P2A a 279€ es mejor opción para productividad general), si te basta con color calibrado sRGB a 75 Hz (el ASUS ProArt PA278CV cuesta 279€), o si prefieres 4K a QHD (el LG 27UP850N-W o el ASUS ProArt PA279CRV son opciones 4K).
 
 ---
 
 ## PA278CGV vs LG 27UP850N-W en productividad general
 
-Si no necesitas AdobeRGB ni calibración certificada, el LG 27UP850N-W (9.1/10 en FitzDesk) ofrece una pantalla 4K con USB-C a 96 W a un precio similar. La decisión depende de la carga de trabajo: para trabajo de color exigente, el PA278CGV; para productividad general con más resolución y algo más de potencia de carga, el 27UP850N-W.
+Si no necesitas gama DCI-P3 amplia ni calibración certificada, el LG 27UP850N-W (9.1/10 en FitzDesk) ofrece una pantalla 4K con USB-C a 96 W por algo más (459,96€ en nuestro análisis). La decisión depende de la carga de trabajo: para trabajo de color exigente, el PA278CGV; para productividad general con más resolución y algo más de potencia de carga, el 27UP850N-W.
 
 ---
 
 ## Preguntas frecuentes
 
-**¿La calibración de fábrica incluye el informe impreso?**
-Sí, el PA278CGV viene con un informe de calibración en papel con los valores medidos de esa unidad específica (no un documento genérico de la línea de producción).
+**¿La calibración de fábrica incluye informe?**
+Sí, ASUS incluye un informe de precalibración de color entre los accesorios de la caja, y el monitor cuenta con la certificación Calman Verified.
 
 **¿Puedo calibrar el monitor con un colorímetro externo?**
-Sí, el ProArt Creator Hub acepta perfiles ICC generados por colorímetros externos (X-Rite, Datacolor). Esto permite recalibrar el monitor después de años de uso cuando el panel envejece.
+Sí, como cualquier monitor puedes generar un perfil ICC con un colorímetro externo (X-Rite, Datacolor) y cargarlo en el sistema operativo. Esto permite corregir la deriva de color cuando el panel envejece con los años.
 
-**¿Las 165 Hz del DisplayPort sirven para trabajo visual?**
-Para trabajo con gráficos e interfaz, sí. La fluidez de la interfaz a 165 Hz frente a los 60 Hz estándar de otros monitores profesionales es un plus apreciable en el uso diario, aunque para la precisión de color lo relevante es el espacio de color, no la tasa de refresco.
+**¿Los 144 Hz sirven para trabajo visual?**
+Para trabajo con gráficos e interfaz, sí. La fluidez de la interfaz a 144 Hz frente a los 60-75 Hz habituales en otros monitores profesionales es un plus apreciable en el uso diario, aunque para la precisión de color lo relevante es el espacio de color, no la tasa de refresco.
 
 ---
 
 ## 🐿️ Fitz recomienda
 
-El PA278CGV es el monitor para el teletrabajador que también edita. El 99% AdobeRGB con calibración de fábrica es real y verificable —viene con el informe— y el USB-C a 90W simplifica el setup. Si solo haces trabajo de oficina, el AOC U27P2A o el LG 27UP850N-W dan más valor por menos dinero. Si editas fotografías o diseñas con precisión de color y quieres un monitor que no te mienta en el color, este es el monitor correcto en 2026. Mi nota: 8.5/10
+El PA278CGV es un monitor para el teletrabajador que también edita. La calibración de fábrica con Calman Verified es real y verificable —viene con el informe— y el USB-C a 90W simplifica el setup. A 390€ ya no es una ganga: si solo haces trabajo de oficina, el AOC U27P2A da más valor por menos dinero, y si te basta con sRGB a 75 Hz, el ProArt PA278CV ofrece casi lo mismo por 279€. Si editas fotografía o vídeo para pantalla, quieres gama DCI-P3 amplia y además valoras los 144 Hz, aquí tienes un monitor que no te mienta en el color. Mi nota: 8.0/10
 
 ---
 
