@@ -13,7 +13,7 @@ criterios:
   compatibilidad: 9.5
   sonido_imagen: 8.0
   calidad_precio: 7.5
-precio: "247,31€"
+precio: "268,94€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=jabra+evolve2+65+flex"
 conectividad: "Bluetooth 5.2 multipunto / adaptador Jabra Link 390 (USB-A o USB-C)"
 cable: "Inalámbrico (USB-C para carga y uso con cable)"
@@ -41,7 +41,7 @@ instagram_contras_frases:
 
 El Jabra Evolve2 30 SE ya demostró en FitzDesk que unos auriculares específicos para videollamadas cambian la experiencia de quien teletrabaja en un entorno con ruido. El Evolve2 65 Flex es el paso siguiente dentro de la misma familia: inalámbrico, con cancelación activa de ruido híbrida en la escucha, micrófono en brazo y un diseño plegable pensado para el trabajo híbrido, ese día a día que alterna jornadas en casa con días en la oficina o en un coworking.
 
-Jabra lo presenta como el auricular profesional más portátil de su catálogo, y las especificaciones lo respaldan: 136 g, plegado en dos ejes y una autonomía de hasta 32 horas. Su precio de lanzamiento fue de 299€; en PcComponentes se encuentra actualmente desde 247,31€, lo que lo sitúa en la franja alta de los auriculares para videollamadas.
+Jabra lo presenta como el auricular profesional más portátil de su catálogo, y las especificaciones lo respaldan: 136 g, plegado en dos ejes y una autonomía de hasta 32 horas. Su precio de lanzamiento fue de 299€; en PcComponentes la versión sin base de carga parte de 268,94€ a través de un vendedor externo, y la versión con base de carga inalámbrica, vendida por la propia tienda, cuesta 314,74€. Eso lo sitúa en la franja alta de los auriculares para videollamadas.
 
 ---
 
@@ -76,7 +76,7 @@ Además, el piloto rojo de ocupado (busylight) se enciende durante las llamadas,
 
 - **Formato supraaural**: al apoyar sobre la oreja, puede resultar menos cómodo que un circumaural en jornadas muy largas
 - **Sonido orientado a voz**: correcto para música de fondo, pero sin la calidad musical de unos auriculares de consumo de gama alta (solo AAC y SBC)
-- **Precio elevado**: por encima de los 240€, el coste se justifica sobre todo en uso profesional intensivo
+- **Precio elevado**: por encima de los 260€, el coste se justifica sobre todo en uso profesional intensivo
 
 ---
 

@@ -13,7 +13,7 @@ criterios:
   compatibilidad: 8.5
   sonido_imagen: 9.0
   calidad_precio: 7.5
-precio: "379€"
+precio: "349€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=sony+wh-1000xm6"
 conectividad: "Bluetooth multipunto (2 dispositivos) / jack 3,5 mm · SBC, AAC, LDAC, LC3"
 cable: "Inalámbrico (cable de audio opcional)"
@@ -41,7 +41,7 @@ instagram_contras_frases:
 
 La cancelación activa de ruido es, para muchos teletrabajadores, la herramienta de concentración más eficaz que existe. El tráfico, la obra del piso de arriba, la lavadora o la televisión del salón desaparecen o se atenúan lo suficiente como para trabajar con la cabeza en lo que importa. La serie WH-1000X de Sony lleva años marcando la referencia en este terreno, y los WH-1000XM6 son su generación más reciente.
 
-Este análisis no se centra en la música, sino en lo que estos auriculares aportan al trabajo desde casa: capacidad de aislar del ruido durante horas, multipunto para alternar entre ordenador y móvil y calidad de las llamadas. Con un precio oficial de lanzamiento de 469€, en PcComponentes se encuentran actualmente desde 379€, una cifra que los sitúa muy por encima de los auriculares específicos de oficina.
+Este análisis no se centra en la música, sino en lo que estos auriculares aportan al trabajo desde casa: capacidad de aislar del ruido durante horas, multipunto para alternar entre ordenador y móvil y calidad de las llamadas. Con un precio oficial de lanzamiento de 469€, en MediaMarkt están a 349€ y en PcComponentes rondan los 371€ (versión negra, vendida por la propia tienda), una cifra que los sitúa muy por encima de los auriculares específicos de oficina.
 
 ---
 
@@ -75,7 +75,7 @@ El modo de sonido ambiente y la función de pausa al hablar permiten mantener un
 ## Lo mejorable
 
 - **Micrófono sin brazo**: la voz en llamadas no alcanza la claridad de unos auriculares profesionales con micrófono en brazo
-- **Precio**: desde 379€, cuestan bastante más que alternativas pensadas específicamente para oficina
+- **Precio**: desde 349€, cuestan bastante más que alternativas pensadas específicamente para oficina
 - **Circumaurales cerrados**: en jornadas largas con calor pueden resultar calurosos
 
 ---

@@ -6,7 +6,7 @@ fecha: "2027-01-17"
 descripcion: "Auriculares para teletrabajo: con cable, inalámbricos o con cancelación de ruido. Cómo elegir según tus reuniones, tu entorno y tu presupuesto."
 imagen: "/images/articulos/auriculares-teletrabajo-guia-2027.webp"
 imagen_thumb: "/images/articulos/auriculares-teletrabajo-guia-2027-thumb.webp"
-presupuesto: "93€ - 379€"
+presupuesto: "93€ - 349€"
 tiempo_lectura: "8 min"
 tipo: "guia"
 borrador: true
@@ -67,7 +67,7 @@ El [Jabra Evolve2 30 SE](/articulo/jabra-evolve2-30-se-analisis/) es la referenc
 
 Los auriculares inalámbricos profesionales combinan lo mejor de los dos mundos: micrófono en brazo optimizado para la voz y la libertad del inalámbrico, con adaptadores USB dedicados que ofrecen una conexión más estable que el Bluetooth integrado del portátil.
 
-### Jabra Evolve2 65 Flex — ~247€ — 8.5/10
+### Jabra Evolve2 65 Flex — ~269€ — 8.5/10
 
 El [Jabra Evolve2 65 Flex](/articulo/jabra-evolve2-65-flex-analisis/) es la opción para quien trabaja en modelo híbrido. Micrófono en brazo con tecnología ClearVoice, cancelación activa de ruido híbrida, multipunto Bluetooth para portátil y móvil, adaptador USB incluido y hasta 32 horas de autonomía sin ANC. Pesa 136 g y se pliega en dos ejes para caber en cualquier mochila. Hay versiones certificadas para Microsoft Teams (MS) y para Zoom y Google Meet (UC).
 
@@ -81,7 +81,7 @@ El [Jabra Evolve2 65 Flex](/articulo/jabra-evolve2-65-flex-analisis/) es la opci
 
 Los auriculares de consumo de gama alta con ANC no se diseñan para la oficina, pero hay un caso en el que son la mejor elección: cuando el problema principal es el ruido del entorno y el trabajo exige muchas horas de concentración.
 
-### Sony WH-1000XM6 — ~379€ — 8.5/10
+### Sony WH-1000XM6 — ~349€ — 8.5/10
 
 Los [Sony WH-1000XM6](/articulo/sony-wh-1000xm6-analisis/) tienen una de las mejores cancelaciones de ruido del mercado, con el procesador QN3 y 12 micrófonos dedicados a la ANC. Ofrecen hasta 30 horas de autonomía con la cancelación activa, multipunto para dos dispositivos y un diseño plegable que vuelve tras la generación anterior. Además, son los más polivalentes de esta guía para escuchar música fuera del horario laboral.
 
@@ -95,7 +95,7 @@ Los [Sony WH-1000XM6](/articulo/sony-wh-1000xm6-analisis/) tienen una de las mej
 
 | | Evolve2 30 SE | Evolve2 65 Flex | WH-1000XM6 |
 |---|---|---|---|
-| Precio aproximado | ~93€ | ~247€ | ~379€ |
+| Precio aproximado | ~93€ | ~269€ | ~349€ |
 | Conexión | Cable USB | Bluetooth + adaptador USB | Bluetooth / jack 3,5 mm |
 | Micrófono | En brazo | En brazo | Integrado en las copas |
 | ANC en la escucha | No | Sí (híbrida) | Sí (QN3, 12 micrófonos) |
