@@ -22,6 +22,14 @@ keywords_secundarias:
   - "monitor QHD DCI-P3 calibrado"
   - "monitor profesional color teletrabajo"
   - "ASUS ProArt 27 pulgadas USB-C"
+tamano: "27 pulgadas"
+resolucion: "QHD (2560×1440)"
+panel: "IPS"
+frecuencia: "144 Hz (FreeSync Premium)"
+puertos: "USB-C (DP Alt Mode, 90 W), DisplayPort 1.4, 2× HDMI 2.0, 4× USB-A 3.2, salida de auriculares"
+brillo: "350 nits"
+hdr: "DisplayHDR 400 · 95% DCI-P3 · 100% sRGB"
+usb_c_vatios: "90 W"
 ---
 
 La mayoría de los monitores de teletrabajo están optimizados para el trabajo de oficina estándar: resolución alta, buen brillo, soporte ergonómico. El ASUS ProArt PA278CGV está optimizado para algo más específico: color preciso certificado, con una cobertura del 95% DCI-P3 y del 100% sRGB, calibración de fábrica a Delta E < 2 y certificación Calman Verified. Eso lo convierte en una opción muy sólida para el teletrabajador que también es fotógrafo, diseñador gráfico o trabaja con materiales visuales donde el color tiene que ser fiable.

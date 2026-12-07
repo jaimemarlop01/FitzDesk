@@ -32,7 +32,7 @@ compatible: "Windows / macOS"
 fecha_actualizacion: "2026-12-07"
 actualizado: true
 ---
-> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 169,99€ en la tienda oficial de Logitech (PcComponentes solo tiene la versión Mini).
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 169,99€ en la tienda oficial de Logitech (PcComponentes no lo vende directamente).
 
 Los teclados mecánicos siempre se han asociado al gaming: grandes, ruidosos, con RGB que iluminaría un estadio. El Logitech MX Mechanical intenta hacer exactamente lo opuesto: llevar la experiencia de escritura mecánica al entorno profesional, con un diseño de oficina, retroiluminación discreta y conectividad inalámbrica de primera línea. Para muchos trabajadores, es el primer teclado mecánico que considerarían en serio.
 

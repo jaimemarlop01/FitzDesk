@@ -639,32 +639,32 @@
     {
       "fecha": "2026-12-10",
       "diaSemana": "jueves",
-      "slug": "borrador-keychron-k8-max-analisis",
-      "titulo": "Keychron K8 Max: el TKL inalámbrico con todos los extras que buscabas",
+      "slug": "borrador-keychron-k8-ultra-analisis",
+      "titulo": "Keychron K8 Ultra: TKL inalámbrico con aluminio y 760 h de batería",
       "categoria": "teclados",
       "prioridad": "ALTA",
       "tipo": "analisis",
-      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+      "nota": "Sustituye a borrador-keychron-k8-max-analisis (2026-12-07)"
     },
     {
       "fecha": "2026-12-15",
       "diaSemana": "martes",
-      "slug": "borrador-dell-s2722dc-analisis",
-      "titulo": "Dell S2722DC 27\" QHD USB-C: el monitor de productividad sin complicaciones",
+      "slug": "borrador-dell-s2725dc-analisis",
+      "titulo": "Dell S2725DC: QHD a 144 Hz con USB-C de 65 W y soporte completo",
       "categoria": "monitores",
       "prioridad": "ALTA",
       "tipo": "analisis",
-      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+      "nota": "Sustituye a borrador-dell-s2722dc-analisis (2026-12-07)"
     },
     {
       "fecha": "2026-12-17",
       "diaSemana": "jueves",
-      "slug": "borrador-microsoft-bluetooth-desktop-analisis",
-      "titulo": "Microsoft Bluetooth Desktop: el combo teclado y ratón para el setup minimalista",
+      "slug": "borrador-logitech-signature-slim-mk950-analisis",
+      "titulo": "Logitech Signature Slim MK950: combo silencioso y multidispositivo",
       "categoria": "setups",
       "prioridad": "ALTA",
       "tipo": "analisis",
-      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+      "nota": "Sustituye a borrador-microsoft-bluetooth-desktop-analisis (2026-12-07)"
     },
     {
       "fecha": "2026-12-20",
@@ -749,12 +749,12 @@
     {
       "fecha": "2027-01-12",
       "diaSemana": "martes",
-      "slug": "borrador-keychron-k3-max-analisis",
-      "titulo": "Keychron K3 Max: mecánico inalámbrico de perfil bajo para trabajar",
+      "slug": "borrador-logitech-mx-mechanical-mini-analisis",
+      "titulo": "Logitech MX Mechanical Mini: el mecánico MX en formato compacto",
       "categoria": "teclados",
       "prioridad": "ALTA",
       "tipo": "analisis",
-      "nota": "⏰ Recuerda publicar entre las 9:00 y las 14:00"
+      "nota": "Sustituye a borrador-keychron-k3-max-analisis (2026-12-07)"
     },
     {
       "fecha": "2027-01-14",
