@@ -17,7 +17,6 @@ precio: "649€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=lenovo+ideapad+5+pro+14"
 tiempo_lectura: "6 min"
 tipo: "analisis"
-borrador: true
 keyword_principal: "Lenovo IdeaPad 5 Pro teletrabajo"
 keywords_secundarias:
   - "portátil pantalla OLED 2K"
