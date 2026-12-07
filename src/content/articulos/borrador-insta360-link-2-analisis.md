@@ -40,7 +40,7 @@ instagram_contras_frases:
 
 La mayoría de las webcams resuelven un problema: verte con más calidad que la cámara del portátil. La Insta360 Link 2 intenta resolver varios a la vez. Es una webcam 4K con un sensor de 1/2 pulgada, mucho mayor que el de una webcam convencional, montada sobre un pequeño gimbal motorizado de dos ejes que gira e inclina la cámara para seguirte cuando te mueves. A eso suma control por gestos, un modo pizarra, una vista cenital del escritorio y un modo de privacidad físico.
 
-Cuesta 228,99€ en PcComponentes, vendida por la propia tienda, en línea con los 229,99€ de la tienda oficial de Insta360. Es un precio de gama alta: más del triple que una buena webcam Full HD como la Logitech Brio 505. La pregunta, por tanto, no es si es buena, sino para quién compensa.
+Cuesta 228,99€ en PcComponentes, vendida por la propia tienda. En la tienda oficial de Insta360 su precio de referencia es de 229,99€, aunque en diciembre de 2026 tenía una promoción a 169€, así que conviene comparar antes de comprar. Es un precio de gama alta: más del triple que una buena webcam Full HD como la Logitech Brio 505. La pregunta, por tanto, no es si es buena, sino para quién compensa.
 
 ---
 

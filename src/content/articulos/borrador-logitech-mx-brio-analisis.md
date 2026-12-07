@@ -13,7 +13,7 @@ criterios:
   compatibilidad: 8.5
   sonido_imagen: 9.0
   calidad_precio: 7.0
-precio: "194,96€"
+precio: "189,50€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=logitech+mx+brio"
 tiempo_lectura: "7 min"
 tipo: "analisis"
@@ -38,7 +38,7 @@ instagram_contras_frases:
   - "El 4K casi nunca llega a tu reunión"
 ---
 
-La webcam es el periférico que más influye en cómo te perciben en el trabajo remoto, y a la vez uno de los que menos atención recibe. La Logitech MX Brio es la apuesta más ambiciosa de Logitech en este terreno: la primera webcam de la gama MX, con el sensor más grande que ha usado la marca en una cámara de este tipo, resolución 4K, dos micrófonos con reducción de ruido y un modo para enseñar documentos sobre la mesa. Su precio también es de gama alta: 194,96€ en PcComponentes (199,99€ en la tienda oficial de Logitech). La cuestión es si un teletrabajador necesita realmente todo eso o si una webcam Full HD bien resuelta es suficiente.
+La webcam es el periférico que más influye en cómo te perciben en el trabajo remoto, y a la vez uno de los que menos atención recibe. La Logitech MX Brio es la apuesta más ambiciosa de Logitech en este terreno: la primera webcam de la gama MX, con el sensor más grande que ha usado la marca en una cámara de este tipo, resolución 4K, dos micrófonos con reducción de ruido y un modo para enseñar documentos sobre la mesa. Su precio también es de gama alta: 189,50€ en PcComponentes (199,99€ en la tienda oficial de Logitech). La cuestión es si un teletrabajador necesita realmente todo eso o si una webcam Full HD bien resuelta es suficiente.
 
 ---
 
@@ -65,7 +65,7 @@ La construcción es de las mejores de su categoría: carcasa que incorpora plás
 
 ## Lo mejorable
 
-- **Precio alto**: a 194,96€, cuesta casi tres veces más que la Logitech Brio 505
+- **Precio alto**: a 189,50€, cuesta casi tres veces más que la Logitech Brio 505
 - **Requiere USB 3.0 para 4K**: en puertos USB 2.0 pierde su principal reclamo
 - **4K poco aprovechable en llamadas**: las plataformas de videollamada rara vez transmiten por encima de 1080p
 
@@ -83,7 +83,7 @@ La construcción es de las mejores de su categoría: carcasa que incorpora plás
 
 La Brio 505 (70,95€, 8.5/10 en FitzDesk) graba en Full HD, tiene encuadre automático, tapa de privacidad física y es plug-and-play. Para la mayoría de las videollamadas, la imagen que ve el resto de participantes es razonablemente parecida en buenas condiciones de luz, porque la propia plataforma comprime y limita la resolución.
 
-La MX Brio se distancia cuando las condiciones son difíciles: poca luz, contraluz o necesidad de recortar el encuadre. También suma Show Mode, mejores micrófonos y una construcción claramente superior. La diferencia de unos 125€ tiene sentido para quien vive delante de la cámara; para el teletrabajador con unas pocas reuniones al día, la 505 es la compra más racional.
+La MX Brio se distancia cuando las condiciones son difíciles: poca luz, contraluz o necesidad de recortar el encuadre. También suma Show Mode, mejores micrófonos y una construcción claramente superior. La diferencia de unos 119€ tiene sentido para quien vive delante de la cámara; para el teletrabajador con unas pocas reuniones al día, la 505 es la compra más racional.
 
 ---
 
@@ -108,4 +108,4 @@ La MX Brio es, probablemente, la mejor webcam que puedes poner encima de un moni
 
 ## Conclusión
 
-La Logitech MX Brio es una webcam premium en todos los sentidos: sensor grande que rinde bien con poca luz, 4K a 30 fps o 1080p a 60 fps, micrófonos dobles, Show Mode y una construcción excelente. Su principal problema es el contexto de uso: en videollamadas convencionales, buena parte de su ventaja técnica no llega al otro lado. A 194,96€, es una compra muy recomendable para quien hace de la cámara una herramienta profesional, y excesiva para el uso de teletrabajo más habitual.
+La Logitech MX Brio es una webcam premium en todos los sentidos: sensor grande que rinde bien con poca luz, 4K a 30 fps o 1080p a 60 fps, micrófonos dobles, Show Mode y una construcción excelente. Su principal problema es el contexto de uso: en videollamadas convencionales, buena parte de su ventaja técnica no llega al otro lado. A 189,50€, es una compra muy recomendable para quien hace de la cámara una herramienta profesional, y excesiva para el uso de teletrabajo más habitual.

@@ -13,7 +13,7 @@ criterios:
   autonomia: 8.5
   conectividad: 8.0
   calidad_precio: 8.5
-precio: "40€"
+precio: "40,99€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=logitech+signature+m650+large"
 tiempo_lectura: "5 min"
 tipo: "analisis"
@@ -70,7 +70,7 @@ El peso con batería es de 101 gramos. El diseño es asimétrico para mano derec
 
 ## M650 L vs M750 vs MX Anywhere 3S
 
-Los tres son ratones inalámbricos silenciosos de Logitech por debajo de 65€. El M650 L (40€) y el M750 (45€) son muy similares en función y precio; la diferencia principal es la forma del cuerpo (el M650 L tiene más altura de palma; el M750 tiene más anchura). El MX Anywhere 3S (60€) añade el sensor Darkfield (funciona en cristal), tres dispositivos y SmartWheel, pero sin clic silencioso tan pronunciado como los Signature. Para manos grandes que priorizan el silencio y la ergonomía por encima del resto, el M650 L a 40€ es la elección más directa.
+Los tres son ratones inalámbricos silenciosos de Logitech por debajo de 65€. El M650 L (40,99€) y el M750 (45€) son muy similares en función y precio; la diferencia principal es la forma del cuerpo (el M650 L tiene más altura de palma; el M750 tiene más anchura). El MX Anywhere 3S (60€) añade el sensor Darkfield (funciona en cristal), tres dispositivos y SmartWheel, pero sin clic silencioso tan pronunciado como los Signature. Para manos grandes que priorizan el silencio y la ergonomía por encima del resto, el M650 L a 40€ es la elección más directa.
 
 ---
 
