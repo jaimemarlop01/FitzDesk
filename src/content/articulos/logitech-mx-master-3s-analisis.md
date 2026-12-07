@@ -11,7 +11,7 @@ criterios:
   autonomia: 9.0
   conectividad: 9.0
   calidad_precio: 8.5
-precio: "69,00€"
+precio: "79,98€"
 enlace_afiliado: "https://www.pccomponentes.com/logitech-mx-master-3s"
 tiempo_lectura: "7 min"
 tipo: "analisis"
@@ -37,11 +37,11 @@ especificaciones:
   Compatibilidad: "Windows, macOS, iPadOS, Linux"
   Botones: "7 programables"
   Scroll: "MagSpeed electromagnético"
-fecha_actualizacion: "2026-09-17"
+fecha_actualizacion: "2026-12-07"
 actualizado: true
 imagen_thumb: "/images/articulos/logitech-mx-master-3s-analisis-thumb.webp"
 ---
-> 📅 **Artículo actualizado en junio de 2026**: Precio actualizado a 145,99€ en PcComponentes.
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 79,98€ en PcComponentes.
 
 El Logitech MX Master 3S es el ratón de referencia para teletrabajo productivo: rueda MagSpeed electromagnética, siete botones programables, tres dispositivos con un clic y clic silencioso de serie. Para quien usa el ratón ocho horas al día y quiere que el diseño del producto lo refleje.
 

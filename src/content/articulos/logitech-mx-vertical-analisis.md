@@ -13,7 +13,7 @@ criterios:
   autonomia: 8.5
   conectividad: 8.5
   calidad_precio: 8.5
-precio: "64,98€"
+precio: "74,98€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=Logitech+MX+Vertical"
 tiempo_lectura: "6 min"
 tipo: "analisis"
@@ -28,7 +28,10 @@ dpi: "400–4000 DPI"
 bateria: "~4 meses (pila AA)"
 peso: "135 g"
 compatible: "Windows / macOS / Linux"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 74,98€ en PcComponentes.
 
 La muñeca no miente. Si llevas meses con molestias al final del día, el culpable suele ser la postura forzada que impone cualquier ratón convencional: el antebrazo girado hacia abajo, los tendones en tensión constante durante horas. El Logitech MX Vertical aborda el problema de raíz, no con un masaje ni un reposamuñecas de espuma: cambia el ángulo por completo.
 

@@ -11,7 +11,7 @@ criterios:
   autonomia: 8.0
   conectividad: 8.5
   calidad_precio: 8.0
-precio: "37,65€"
+precio: "47,90€"
 enlace_afiliado: "https://www.pccomponentes.com/logitech-lift"
 tiempo_lectura: "6 min"
 tipo: "analisis"
@@ -30,7 +30,7 @@ especificaciones:
   Compatibilidad: "Windows, macOS, iPadOS, ChromeOS"
   Versiones: "Diestros y zurdos"
   Botones: "6 programables"
-fecha_actualizacion: "2026-09-17"
+fecha_actualizacion: "2026-12-07"
 actualizado: true
 conectividad: "Bluetooth / Logi Bolt (2,4 GHz)"
 cable: "Inalámbrico"
@@ -39,7 +39,7 @@ bateria: "hasta 24 meses (pila AA)"
 peso: "125 g"
 compatible: "Windows, macOS, iPadOS, ChromeOS"
 ---
-> 📅 **Artículo actualizado en junio de 2026**: Precio actualizado a 45,90€ en PcComponentes. Puntuación revisada a 8.2/10.
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 47,90€ en PcComponentes. Puntuación revisada a 8.2/10.
 
 El Logitech Lift Vertical resuelve un problema concreto: la tensión acumulada en la muñeca después de jornadas largas con un ratón convencional. Su diseño en posición vertical elimina la pronación forzada del antebrazo y existe en versión para zurdos, diferencial raro en la categoría de ratones ergonómicos.
 

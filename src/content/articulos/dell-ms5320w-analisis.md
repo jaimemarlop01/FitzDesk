@@ -13,7 +13,7 @@ criterios:
   autonomia: 8.5
   conectividad: 8.0
   calidad_precio: 7.5
-precio: "40€"
+precio: "53,99€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=dell+ms5320w"
 tiempo_lectura: "5 min"
 tipo: "analisis"
@@ -22,7 +22,10 @@ keywords_secundarias:
   - "ratón multi-dispositivo Dell"
   - "ratón Bluetooth tres dispositivos"
   - "ratón teletrabajo barato"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 53,99€ en PcComponentes.
 
 Dell no suele liderar las listas de ratones favoritos del mercado —ese lugar lo ocupa habitualmente Logitech con el MX Anywhere 3S o el MX Master 3S— pero el MS5320W tiene una propuesta de valor clara: ratón inalámbrico multi-dispositivo, Bluetooth + receptor USB, batería de 24 meses con pilas AA y diseño discreto pensado para el entorno profesional, a un precio que raramente supera los 40-45€.
 

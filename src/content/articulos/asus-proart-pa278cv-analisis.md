@@ -13,7 +13,7 @@ criterios:
   conectividad: 9.5
   cuidado_ocular: 8.5
   calidad_precio: 8.5
-precio: "289,00€"
+precio: "279€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=ASUS+ProArt+PA278CV"
 tiempo_lectura: "7 min"
 tipo: "analisis"
@@ -30,7 +30,10 @@ puertos: "USB-C 90W, DisplayPort 1.2, HDMI 2.0, 4x USB-A"
 brillo: "350 nits"
 hdr: "No"
 usb_c_vatios: "90W"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 279€ en PcComponentes.
 
 El ASUS ProArt PA278CV viene con una promesa específica: que el color que ves en pantalla sea el color que ves en el trabajo final. No es una promesa vacía: incluye informe de calibración individual de fábrica con una desviación máxima de Delta E menor a 2 (el umbral por encima del cual las diferencias de color se vuelven visibles al ojo humano). Para diseñadores, fotógrafos y cualquier profesional que trabaje con color, ese detalle vale más que cualquier especificación de brillo.
 

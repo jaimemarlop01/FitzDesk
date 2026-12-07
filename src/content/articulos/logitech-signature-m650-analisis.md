@@ -13,7 +13,7 @@ criterios:
   autonomia: 9.0
   conectividad: 7.5
   calidad_precio: 8.5
-precio: "39,32€"
+precio: "40,99€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=Logitech+Signature+M650"
 tiempo_lectura: "6 min"
 tipo: "analisis"
@@ -28,7 +28,10 @@ dpi: "400–4000 DPI"
 bateria: "~24 meses (pila AA)"
 peso: "101 g"
 compatible: "Windows / macOS / ChromeOS / Linux"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 40,99€ en PcComponentes.
 
 No todos los ratones tienen que tener diez botones, scroll magnético y una app de configuración con cuarenta opciones. A veces lo que necesitas es algo que funcione bien, no haga ruido en la oficina o en las videollamadas, y cuya batería no te preocupe durante dos años. El Logitech Signature M650 es exactamente eso: ninguna sorpresa, ningún fallo, ninguna extravagancia.
 

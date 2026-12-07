@@ -11,7 +11,7 @@ criterios:
   autonomia: 9.0
   conectividad: 9.0
   calidad_precio: 9.2
-precio: "63,99€"
+precio: "80,98€"
 enlace_afiliado: "https://www.pccomponentes.com/logitech-mx-anywhere-3s"
 tiempo_lectura: "6 min"
 tipo: "analisis"
@@ -33,7 +33,7 @@ especificaciones:
   Superficies: "Funciona sobre cristal y superficies brillantes"
   Botones: "6"
   Scroll: "MagSpeed electromagnético"
-fecha_actualizacion: "2026-09-17"
+fecha_actualizacion: "2026-12-07"
 actualizado: true
 conectividad: "Bluetooth / Logi Bolt (2,4 GHz)"
 cable: "USB-C (para carga)"
@@ -42,7 +42,7 @@ bateria: "hasta 70 días"
 peso: "99 g"
 compatible: "Windows, macOS, iPadOS, ChromeOS"
 ---
-> 📅 **Artículo actualizado en junio de 2026**: Precio actualizado a 59,99€ en PcComponentes. Puntuación revisada a 8.6/10.
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 80,98€ en PcComponentes. Puntuación revisada a 8.6/10.
 
 El Logitech MX Anywhere 3S es el ratón compacto del ecosistema MX: 99 gramos, rueda MagSpeed electromagnética, hasta 70 días de batería y soporte para dos dispositivos (Logi Bolt y Bluetooth). Para quien necesita precisión de ratón de escritorio en un formato que cabe en cualquier bolsa de portátil.
 

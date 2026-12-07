@@ -13,7 +13,7 @@ criterios:
   conectividad: 8.5
   cuidado_ocular: 7.5
   calidad_precio: 6.0
-precio: "272,99€"
+precio: "259,99€"
 enlace_afiliado: "https://www.pccomponentes.com/corsair-xeneon-edge-145-lcd-tactil-2k-329-usb-c-hdmi-mate"
 tiempo_lectura: "6 min"
 tipo: "analisis"
@@ -27,7 +27,10 @@ resolucion: "2560×720 (32:9 ultrawide)"
 panel: "AHVA (IPS-like), mate, táctil"
 frecuencia: "60 Hz"
 puertos: "USB-C (DP Alt Mode), HDMI"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 259,99€ en PcComponentes.
 
 Hay una categoría de periféricos que el teletrabajo ha empujado sin que nadie lo anticipara: las segundas pantallas compactas. No un monitor de 27" adicional, sino algo más pequeño y específico — una pantalla para chats, notificaciones, reproductores o paneles de control, mientras el monitor principal queda libre para el trabajo real. El Corsair XENEON Edge es la versión más sofisticada de esa idea: 14,5 pulgadas, táctil, formato ultrawide 32:9, y un soporte magnético que funciona tanto sobre la mesa como montado en el interior del PC.
 
