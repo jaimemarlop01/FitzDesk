@@ -22,6 +22,12 @@ keywords_secundarias:
   - "teclado mecánico premium inalámbrico"
   - "teclado aluminio QMK"
   - "mecánico 75% hot-swap"
+conectividad: "Bluetooth 5.1 (3 dispositivos) / USB-C"
+cable: "Inalámbrico / Con cable"
+switches: "Gateron G Pro hot-swap (Red / Brown / Blue / Banana)"
+formato: "75%, cuerpo de aluminio CNC con montaje gasket (1,6 kg)"
+retroiluminacion: "RGB"
+bateria: "4.000 mAh (4-7 semanas sin retroiluminación)"
 ---
 
 La gama Q de Keychron marcó un antes y un después en los teclados mecánicos de calidad a precio razonable. El Q1 fue la primera propuesta con cuerpo de aluminio CNC, montaje gasket y compatibilidad con QMK/VIA, características que antes solo se encontraban en teclados de edición limitada o precios de tres cifras. El Q1 Pro añade lo que faltaba al Q1: conectividad inalámbrica a través de Bluetooth 5.1 con batería de 4.000 mAh, sin renunciar a ninguna de las virtudes del original.

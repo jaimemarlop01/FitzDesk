@@ -24,6 +24,12 @@ keywords_secundarias:
   - "Razer teclado teletrabajo"
 fecha_actualizacion: "2026-12-07"
 actualizado: true
+conectividad: "HyperSpeed (receptor USB) y Bluetooth (3 dispositivos)"
+cable: "Inalámbrico (carga por USB-C)"
+switches: "Razer Yellow lineales silenciosos, sin hot-swap"
+formato: "Completo con teclado numérico"
+retroiluminacion: "Blanca"
+bateria: "4.000 mAh (hasta 214 h declaradas)"
 ---
 > 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 194,99€ en PcComponentes.
 
@@ -41,7 +47,7 @@ La conectividad soporta hasta tres dispositivos: HyperSpeed de Razer (con el rec
 
 La batería de 4.000 mAh, con las 214 horas que promete Razer en especificaciones, se traduce en semanas de uso con jornadas de trabajo estándar. En uso real con retroiluminación activa, la autonomía se reduce de forma significativa; con retroiluminación apagada, alcanzar varios días o semanas entre cargas es razonable.
 
-El cuerpo es tamaño completo (full size) con teclado numérico, lo que lo diferencia del Logitech MX Mechanical (TKL, sin numpad) y del Keychron Q1 Pro (75%). Para quien usa el numpad con frecuencia en su trabajo, el Pro Type Ultra es una de las pocas opciones mecánicas silenciosas que lo incluyen.
+El cuerpo es tamaño completo (full size) con teclado numérico, lo que lo diferencia del Logitech MX Keys Mini (compacto, sin numpad) y del Keychron Q1 Pro (75%). Para quien usa el numpad con frecuencia en su trabajo, el Pro Type Ultra es una de las pocas opciones mecánicas silenciosas que lo incluyen.
 
 ---
 

@@ -22,6 +22,9 @@ keywords_secundarias:
   - "barra de luz monitor teletrabajo"
   - "iluminación escritorio sin reflejos"
   - "BenQ ScreenBar escritorio"
+conectividad: "Alimentación USB (puerto del monitor o adaptador)"
+cable: "Con cable"
+compatible: "Monitores planos con borde superior de 1 a 3 cm"
 ---
 
 La iluminación del escritorio de teletrabajo es uno de los factores que más influyen en la fatiga visual durante jornadas largas y que menos atención recibe a la hora de montar el setup. Una lámpara de escritorio convencional mal colocada genera reflejos en la pantalla; un techo bien iluminado puede ser insuficiente para trabajo con documentos impresos; la luz natural cambia a lo largo del día y obliga a ajustar constantemente el brillo del monitor.

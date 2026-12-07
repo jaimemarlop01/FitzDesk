@@ -22,6 +22,11 @@ keywords_secundarias:
   - "ratón inalámbrico silencioso Logitech"
   - "ratón SmartWheel Bluetooth"
   - "ratón teletrabajo silencioso"
+conectividad: "Logi Bolt (receptor USB) y Bluetooth"
+cable: "Inalámbrico"
+dpi: "400-4.000 DPI (ajustable por software)"
+bateria: "1 pila AA (hasta 24 meses)"
+peso: "101 g"
 ---
 
 El Logitech Signature M750 ocupa el espacio entre el Signature M650 (analizado en FitzDesk con 8.5/10) y el MX Anywhere 3S en el catálogo de Logitech: más grande que el M650 para manos medianas-grandes, con SmartWheel de desplazamiento rápido, y en el mismo rango de precio que su hermano pequeño.
@@ -69,7 +74,7 @@ La batería AA dura, según Logitech, hasta 24 meses. El peso con batería es de
 
 ## M750 vs Signature M650
 
-El M650 (8.5/10 en FitzDesk) es casi idéntico en prestaciones: misma conectividad, mismo SmartWheel, misma batería. La diferencia es el tamaño —el M650 está pensado para manos pequeñas y medianas; el M750 para medianas y grandes— y algunos detalles de la forma de agarre. Si tu mano supera los 19 cm de longitud o el M650 te parece inestable bajo la palma, el M750 es la respuesta directa.
+El M650 (7.8/10 en FitzDesk) es casi idéntico en prestaciones: misma conectividad, mismo SmartWheel, misma batería. La diferencia es el tamaño —el M650 está pensado para manos pequeñas y medianas; el M750 para medianas y grandes— y algunos detalles de la forma de agarre. Si tu mano supera los 19 cm de longitud o el M650 te parece inestable bajo la palma, el M750 es la respuesta directa.
 
 ---
 

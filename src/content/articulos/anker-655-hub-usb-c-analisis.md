@@ -22,6 +22,9 @@ keywords_secundarias:
   - "hub USB-C 8 en 1"
   - "hub USB-C 4K 60Hz"
   - "hub multiuerto portátil"
+conectividad: "HDMI 2.0 (4K 60 Hz), USB-C datos 10 Gbps, 2× USB-A 3.0, lector SD y microSD, USB-C PD 85 W"
+cable: "Cable USB-C integrado (12 cm)"
+compatible: "Portátiles con USB-C (Windows / macOS), Thunderbolt 3/4"
 ---
 
 Anker lleva años siendo la referencia del mercado de hubs y cargadores portátiles con una fórmula consistente: construir bien, poner el precio en el punto justo y no complicar demasiado las cosas. El 655 USB-C Hub 8 en 1 es uno de sus modelos más equilibrados para el uso de teletrabajo diario: ocho puertos en un cuerpo metálico de menos de 150 gramos, con 85 W de carga pass-through para el portátil y HDMI 2.0 para un monitor 4K a 60 Hz.

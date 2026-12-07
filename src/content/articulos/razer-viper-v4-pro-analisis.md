@@ -24,6 +24,11 @@ criterios:
   calidad_precio: 7.0
 fecha_actualizacion: "2026-12-07"
 actualizado: true
+conectividad: "HyperSpeed 2.4 GHz y Bluetooth"
+cable: "Inalámbrico (carga por USB-C)"
+dpi: "Sensor Focus Pro 50K (hasta 50.000 DPI)"
+bateria: "Hasta 180 h sin iluminación (unas 90 h con RGB)"
+peso: "49 g"
 ---
 > 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 169,99€ en PcComponentes.
 
@@ -61,7 +66,7 @@ La batería es donde el Viper V4 Pro da una lección al mercado: hasta 180 horas
 
 ## ¿Para quién es ideal?
 
-**Petará con:** diseñadores, editores o cualquier profesional que use el ratón de forma intensiva y note el peso al final del día; usuarios ambidiestros; quienes cambien entre sobremesa y portátil (Bluetooth + dongle); perfeccionistas del escritorio limpio que no quieren cables.
+**Encaja perfectamente con:** diseñadores, editores o cualquier profesional que use el ratón de forma intensiva y note el peso al final del día; usuarios ambidiestros; quienes cambien entre sobremesa y portátil (Bluetooth + dongle); perfeccionistas del escritorio limpio que no quieren cables.
 
 **Mejor busca otra opción si:** necesitas forma ergonómica con apoyo lateral (mira el Logitech MX Master 3S) o prefieres no pagar 130€+ por un ratón.
 

@@ -22,6 +22,12 @@ keywords_secundarias:
   - "ratón plegable Bluetooth"
   - "ratón portátil trabajo"
   - "Microsoft ratón compacto"
+conectividad: "Bluetooth 5.0 (sin receptor USB)"
+cable: "Inalámbrico"
+dpi: "Sensor BlueTrack (resolución no publicada)"
+bateria: "Hasta 6 meses (2 h de uso al día)"
+peso: "86 g"
+compatible: "Windows / macOS / Linux"
 ---
 
 El Microsoft Arc Mouse lleva una década siendo uno de los diseños más reconocibles del mundo del hardware. El concepto es simple y elegante: un ratón completamente plano que se curva para adoptar la forma ergonómica cuando lo usas y se aplana de nuevo para caber en cualquier funda o bolsillo cuando no lo necesitas. Al plegarlo se apaga automáticamente; al abrirlo, se enciende. No hay ningún botón de encendido, ningún cable, ningún receptor USB que perder.

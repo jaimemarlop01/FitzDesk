@@ -22,6 +22,14 @@ keywords_secundarias:
   - "monitor 4K 27 pulgadas teletrabajo"
   - "Samsung monitor USB-C 90W"
   - "monitor profesional 4K precio"
+tamano: "27 pulgadas"
+resolucion: "4K UHD (3840×2160)"
+panel: "IPS, contraste 1000:1"
+frecuencia: "60 Hz"
+puertos: "USB-C (DP Alt Mode, 90 W), HDMI, DisplayPort, KVM integrado"
+brillo: "350 cd/m²"
+hdr: "HDR10 · 99% sRGB"
+usb_c_vatios: "90 W"
 ---
 
 Samsung lleva años con el ViewFinity S60UA en catálogo y en 2026 sigue siendo una de las referencias más sólidas en el segmento de monitores 4K de 27 pulgadas con USB-C por debajo de los 400€. Comparte terreno con el LG 27UP850N-W, que hemos analizado por separado, y la comparativa entre ambos es inevitable para quien busca en este rango de precio y especificaciones.
