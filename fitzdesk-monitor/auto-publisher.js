@@ -55,10 +55,33 @@ if (mode === '--check') {
   }
 
   const calendar = JSON.parse(fs.readFileSync(CALENDAR_PATH, 'utf8'));
-  const entry    = (calendar.publicaciones || []).find(p => p.fecha === today);
+  const entries  = calendar.publicaciones || [];
+
+  // Los cron "schedule" de GitHub Actions llegan a ejecutarse con 1-3 días de retraso
+  // (01/12 y 03/12/2026 se saltaron así: el run cayó al día siguiente y no había entrada
+  // para "hoy"). Sin override, se toma la entrada más reciente de los últimos
+  // LOOKBACK_DAYS días que todavía no esté publicada en main (el workflow corre sobre
+  // un checkout de main, así que basta comprobar si existe el .md ya publicado).
+  // Con override se mantiene la coincidencia exacta de fecha.
+  const LOOKBACK_DAYS = 3;
+  let entry;
+  if (process.env.FECHA_OVERRIDE && process.env.FECHA_OVERRIDE.trim()) {
+    entry = entries.find(p => p.fecha === today);
+  } else {
+    const from = new Date(`${today}T00:00:00Z`);
+    from.setUTCDate(from.getUTCDate() - LOOKBACK_DAYS);
+    const fromStr = from.toISOString().slice(0, 10);
+    entry = entries
+      .filter(p => p.fecha && p.fecha >= fromStr && p.fecha <= today)
+      .filter(p => !fs.existsSync(path.join(ARTICLES_DIR, `${publishedSlug(p.slug)}.md`)))
+      .sort((a, b) => b.fecha.localeCompare(a.fecha))[0];
+    if (entry && entry.fecha !== today) {
+      console.log(`Run retrasado: publicando la entrada pendiente del ${entry.fecha}`);
+    }
+  }
 
   if (!entry) {
-    console.log(`Sin publicación programada para ${today}`);
+    console.log(`Sin publicación pendiente para ${today} (ventana de ${LOOKBACK_DAYS} días)`);
     setOutput('status', 'skip');
     process.exit(0);
   }
