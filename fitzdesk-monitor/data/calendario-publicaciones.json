@@ -749,12 +749,12 @@
     {
       "fecha": "2027-01-12",
       "diaSemana": "martes",
-      "slug": "borrador-logitech-mx-mechanical-mini-analisis",
-      "titulo": "Logitech MX Mechanical Mini: el mecánico MX en formato compacto",
+      "slug": "borrador-keychron-k10-ultra-analisis",
+      "titulo": "Keychron K10 Ultra: mecánico completo con Ñ y 600 h de batería",
       "categoria": "teclados",
       "prioridad": "ALTA",
       "tipo": "analisis",
-      "nota": "Sustituye a borrador-keychron-k3-max-analisis (2026-12-07)"
+      "nota": "Sustituye a keychron-k3-max y luego a logitech-mx-mechanical-mini (2026-12-07)"
     },
     {
       "fecha": "2027-01-14",
