@@ -13,7 +13,7 @@ criterios:
   conectividad: 6.5
   durabilidad: 8.0
   calidad_precio: 8.0
-precio: "80€"
+precio: "105,40€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=corsair+k70+core+tkl"
 tiempo_lectura: "6 min"
 tipo: "analisis"
@@ -28,7 +28,10 @@ switches: "Corsair MLX Red V2 (lineal)"
 formato: "TKL (sin numpad)"
 retroiluminacion: "RGB por tecla"
 compatible: "Windows / macOS / Linux"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 105,40€ en PcComponentes.
 
 El Corsair K70 Core TKL llega a un mercado que lleva años pidiendo lo mismo: un mecánico de verdad, sin numpad, a un precio que no duela. A 80€ entra de lleno en el territorio de los Keychron, pero con una propuesta distinta: construcción más robusta, switches propios de Corsair y un acabado claramente orientado a la mesa del escritorio, aunque su ADN sea gaming.
 

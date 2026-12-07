@@ -20,7 +20,7 @@ C:\xampp\htdocs\FitzDesk\fitzdesk-monitor\data\    → Caché persistente
 ## Stack
 
 - **Web**: Astro v4, CSS vanilla, JS vanilla, Fuse.js (buscador), @astrojs/sitemap@3.1.6 (generación automática — versión 3.1.x es la compatible con Astro 4; 3.7.x requiere Astro 5)
-- **Monitor**: Node.js, Groq (llama-3.3-70b-versatile), Discord webhooks
+- **Monitor**: Node.js, Groq (`openai/gpt-oss-120b`, definido en `fitzdesk-monitor/groqConfig.js` — llama-3.3-70b-versatile fue retirado por Groq; sin borradores del 17/08 al fix de diciembre 2026), Discord webhooks
 - **Deploy web**: GitHub Actions → GitHub Pages
 - **Deploy monitor**: GitHub Actions (diario — 8:00 CET / 9:00 CEST) — migrado desde Railway el 2026-06-10
 - **URL**: https://fitzdesk.com (dominio propio verificado en Search Console por DNS el 2026-06-12)
@@ -276,9 +276,11 @@ Objetivos:
 - [x] ✅ Pre-generar carruseles Instagram para todos los artículos del calendario — **COMPLETADO 2026-08-06**: 47 artículos cubiertos (06/08–20/12). 18 artículos (06/08–22/09) commiteados en sesión anterior; 29 artículos (24/09–20/12) generados en esta sesión. 3 imágenes nuevas obtenidas: lenovo-ideapad-5-pro, mejores-hubs-usb-c, thinkpad-x1-carbon-gen13
 
 ## Estado de borradores
-- Última revisión: 2026-09-17
-- Borradores pendientes: 33
-- Listos para publicar: 11
+- Última revisión: 2026-12-07
+- Borradores pendientes: 9 (8 listos + ADATA bloqueado a propósito) — tras las publicaciones del 07/12 quedan 5 con fecha (08/12–20/12)
+- Listos para publicar: 8
+- **⚠️ 0 borradores útiles después del 20/12/2026** — el martes 22/12 es el primer día sin contenido. Lanzar búsqueda de productos ya
+- **Revisión 2026-12-07**: guía `mejores-perifericos-teletrabajo-2026` con descripción recortada (163→143 caracteres); `borrador-asus-vivobook-15-oferta` descartado (oferta de Prime Day de junio caducada, eliminados .md e imágenes); `lenovo-ideapad-5-pro-analisis` publicado con `fecha` corregida de 2026-10-13 a 2026-12-07 (`auto-publisher.js --process` no actualiza el campo `fecha` — revisar la fecha del frontmatter de borradores que se publiquen con retraso)
 - Última ejecución de completar-borradores: 2026-09-17
 - Borradores descartados: 0
 - Borradores completados: 28 (pasada 2026-09-17: imágenes reales obtenidas con imageCollector para 28 borradores con imagen_placeholder:true; eliminado imagen_placeholder de todos; avisos de afiliado eliminados del cuerpo en 9 artículos; fitzQuote migrado al cuerpo y eliminado del frontmatter en 8 artículos; enlace_afiliado corregido en borrador-asus-vivobook-15-oferta)
@@ -366,8 +368,16 @@ De esos 14, **4 se conservaron y completaron** (traídos a `develop` con frontma
 **Bug corregido en `analyzer.js`**: el segundo borrador descartado tenía `borrador: false` en el frontmatter pese a estar recién generado sin revisar. Causa: `generateDraft()` deja que la IA genere el frontmatter completo como texto libre (incluyendo el campo `borrador:`), y el código nunca lo validaba después — al contrario que `precio:` y `enlace_afiliado:`, que sí se sobrescriben siempre en `injectPcData()`. Corregido añadiendo una normalización forzada antes de `injectPcData()`: si el campo existe con cualquier valor (`true` o `false`), se fuerza a `true`; si no existe, se inserta antes del cierre del frontmatter. Mismo patrón defensivo que ya usaban `precio`/`enlace_afiliado`.
 
 ## Estado del código
-- Última revisión: 2026-09-17 (25ª pasada — auditoría completa)
-- Errores críticos pendientes: 0 | Estado: ✅ Sin errores críticos
+- Última revisión: 2026-12-07 (26ª pasada)
+- Errores críticos pendientes: 0 | Estado: ✅ Sin errores críticos (el único crítico del informe — 01/12 y 03/12 sin publicar — se resolvió lanzándolas a mano)
+- **Bug crítico corregido 2026-12-07 — publicaciones saltadas en silencio por runs retrasados**: los runs `schedule` del 01/12 y 03/12 se ejecutaron al día siguiente (02/12 01:13 y 04/12 07:15 Madrid); `auto-publisher.js --check` buscaba solo la fecha exacta de hoy → `skip` sin aviso. Además 24/09 (lenovo-ideapad-5-pro) y 29/09 (razer-pro-click-mini) nunca se publicaron. **Fix** (commits 728cf02 + d24b735): sin `fecha_override`, `--check` publica la entrada pendiente MÁS ANTIGUA de los últimos 3 días; "publicada" = existe el .md en main sin `borrador: true`; avisa a Discord de entradas de los últimos 14 días que quedaron fuera de la ventana. `publicar-automatico.yml` con bloque `concurrency` (grupo `publicar-automatico`, sin cancelar). Los 4 artículos atrasados se publicaron a mano el 07/12, espaciados 3h
+- **Merge completo develop → main 2026-12-07** (commit 9a49976): main llevaba desde septiembre sin recibir develop (54 commits: precios del 17/09, correcciones de texto en 17 artículos, fixes de la 25ª pasada). Conflictos: código/artículos de develop, carruseles de Instagram de main
+- **Advertencias pendientes (26ª pasada)**:
+  - `monitor.js:573-581` — si `generateDraft` falla de forma persistente, la noticia no se marca como procesada: se reintenta a diario, gasta Gemini y manda un aviso a Discord por noticia y día; tokens de llamadas fallidas no se contabilizan. Sugerido: contador de intentos en cache.json y marcar procesada tras 3 fallos
+  - `publicar-automatico.yml:138-166` — URL a Discord antes de que termine el deploy (pendiente desde 14ª)
+  - `[slug].astro:133-137` — `precioLimpio` con formatos no estándar en JSON-LD (pendiente desde 18ª)
+  - `socialContent.js:266` — `Math.max(maxTokens, 4000)` anula el parámetro `maxTokens`
+  - Sugerencia: el embed de Discord no indica cuándo una publicación es de un run retrasado
 - **Advertencias pendientes confirmadas (25ª pasada)**:
   - `src/pages/articulo/[slug].astro:228,265` — `{puntuacion && ...}` falsy check incorrecto; debería ser `{puntuacion != null && ...}` (nuevo)
   - `src/pages/comparar.astro:150` — `document.getElementById('comparar-data').textContent` sin null-check; TypeError si el elemento no existe (nuevo)
@@ -516,9 +526,12 @@ De esos 14, **4 se conservaron y completaron** (traídos a `develop` con frontma
   - 14 artículos de análisis — bloque `criterios:` con 5 valores reales por categoría (ratones: ergonomia/precision/autonomia/conectividad/calidad_precio · teclados: tacto/ruido/conectividad/durabilidad/calidad_precio · monitores: calidad_imagen/ergonomia_soporte/conectividad/cuidado_ocular/calidad_precio · portátiles: rendimiento/bateria/pantalla/teclado_trackpad/calidad_precio)
 
 ## Estado de precios
-- Última revisión de precios: 2026-09-17
-- Artículos con precio desactualizado: 13
-- Artículos pendientes de revisión: 17 (10 a revisar + 7 sin precio fiable; ver informe completo del 2026-09-17)
+- Última revisión de precios: 2026-12-07
+- Artículos con precio desactualizado: 0
+- Artículos pendientes de revisión: 34 (12 con precio dudoso + 22 sin precio fiable)
+- **Revisión 2026-12-07** (idealo.es bloqueado toda la sesión — fuente principal: PcComponentes). **18 precios aplicados** con `articleUpdater.js`: mx-master-3s 79,98€, lift-vertical 47,90€, mx-anywhere-3s 80,98€, mx-keys-s 94,90€, lg-ultragear-34gx90sb-w 810,95€, mk470 46,98€, corsair-k70-core-tkl 105,40€, corsair-xeneon-edge 259,99€, mx-vertical 74,98€, signature-m650 40,99€, asus-proart-pa278cv 279€, razer-viper-v4-pro 169,99€, dell-ms5320w 53,99€, jabra-evolve2-30-se 92,99€, mx-keys-mini 90,99€, mx-mechanical 169,99€ (fuente logitech.com/es-es — aviso corregido a mano), razer-pro-type-ultra 194,99€ (solo distribución US), benq-pd2705q 300€. Los avisos 📅 antiguos (que `articleUpdater.js` no renueva si ya existe uno) se actualizaron a mano a diciembre con el precio nuevo
+- **Precio dudoso, sin aplicar — verificar a mano** (vendedor marketplace o salto grande): benq-gw2780 (227→391,35€), hp-935-creator-wireless (59,99→89€), aoc-q27p3cv (263,74→321€), cherry-kc-6000-slim (38,59→65,98€), logitech-brio-505 (70,95→108,32€), kensington-pro-fit-ergo (45→58,05€, confirmar SKU). **Confirmar variante antes de aplicar**: msi-pro-mp341cq (216€ versión 100Hz / 229€ E12 120Hz), lg-32un880 (469,35€ como 32UN880K), microsoft-arc-mouse (78,23€ como "Surface Arc Mouse"). Sin cambio: logitech-mobi-fold, razer-seiren-v3-pro
+- **Sin precio fiable (2026-12-07)**: 22 — probables descatalogados con sucesor en tienda (logitech-k380→K380s, dell-s2722qc→S2725QC, razer-pro-click→V2, samsung-s60ua→S27D604UAU, hp-probook-455-g10, samsung-s27a600, lg-27un880, lg-27up850n, microsoft-bluetooth-ergonomic-mouse, trust-tk-350-silent), Keychron (k8-pro, v1, k2-v2, k2-max, q1-pro — keychron.com.es devolvió 429), logitech-pop-keys (agotado en fabricante), anker-655-hub-usb-c, asus-rog-strix-scar-18, airra-labs, y las 3 configs descatalogadas (no reabrir)
 - **Artículos sin precio fiable (2026-09-17)**: 7 — `asus-vivobook-15-oled-analisis` (config descatalogada), `lenovo-thinkpad-e14-gen6-analisis` (config descatalogada), `lg-gram-14-2025-analisis` (config descatalogada), `dell-s2722qc-analisis` (PcComponentes eliminó página, sin alternativa verificada), `lg-27up850n-analisis` (ídem), `razer-pro-click-analisis` (ídem), `trust-tk-350-silent-analisis` (múltiples retailers pero sin precio verificado en idealo ni PcComponentes en esta sesión)
 - **Precios con cambio detectado (2026-09-17, pendientes de ejecutar `articleUpdater.js`)**: logitech-mx-master-3s (145,99€→69,00€ idealo), logitech-lift-vertical (45,90€→37,65€ idealo), logitech-mx-anywhere-3s (59,99€→63,99€ subida idealo), logitech-mx-keys-s (74,95€→87,18€ subida idealo), benq-gw2780 (266,81€→227,00€ idealo), lg-27un880 (435,00€→417,69€ idealo), logitech-k380 (39,99€→34,95€ idealo), samsung-s27a600 (489€→291,04€ auditoría 30/08 — verificar antes de ejecutar), lg-ultragear-34gx90sb-w (999€→824,99€ idealo), aoc-q27p3cv (279,99€→263,74€ MediaMarkt), logitech-mk470 (46,98€→39,99€ idealo), cherry-kc-6000-slim (49,99€→38,59€ idealo), hp-935-creator-wireless (59,99€→83,99€ subida, auditoría 30/08 — verificar antes de ejecutar)
 - **Artículos sin precio fiable (2026-08-30)**: 6 — `asus-vivobook-15-oled-analisis`, `dell-s2722qc-analisis`, `lenovo-thinkpad-e14-gen6-analisis`, `lg-27up850n-analisis`, `lg-gram-14-2025-analisis`, `razer-pro-click-analisis` — 3 por config descatalogada (no reabrir), 3 por página eliminada en PcComponentes sin alternativa fiable verificada
@@ -557,9 +570,9 @@ De esos 14, **4 se conservaron y completaron** (traídos a `develop` con frontma
 
 ## Estado del calendario de publicaciones
 - Ritmo: Domingo c/2 semanas (guía/comparativa) · Martes y jueves (análisis/lanzamiento, 9:00–14:00 — hora exacta no garantizada por retrasos de cola en GitHub Actions, ver nota 2026-06-18)
-- Calendario generado: 2026-09-17
-- Próxima publicación: 2026-09-20 — mejor-teclado-mecanico-teletrabajo-2026 (guía, domingo)
-- Semanas de contenido disponibles: ~13 (hasta 2026-12-20)
+- Calendario generado: 2026-09-17 (66 entradas)
+- Próxima publicación: 2026-12-08 — logitech-signature-m650-large-analisis (martes); luego k8-max 10/12, dell-s2722dc 15/12, microsoft-bluetooth-desktop 17/12, guía mejores-perifericos 20/12
+- Semanas de contenido disponibles: ~2 (hasta 2026-12-20) — **calendario vacío desde el 22/12**
 - Borradores listos para publicar: 10 análisis/lanzamientos + 4 guías/comparativas pendientes
 - Borradores incompletos (no planificados): 0
 - Sin programar: ninguno
@@ -637,7 +650,9 @@ A partir de ahora, cualquier publicación automática futura disparará el deplo
 - Cuando lleguen al mercado: ejecutar agente actualizar-lanzamiento con el slug correspondiente
 
 ## Últimas publicaciones
-- Última publicación: 2026-07-28 — "Cherry KC 6000 Slim: teclado mecánico compacto para teletrabajo" (analisis, teclados) — publicado automáticamente vía workflow. Instagram pendiente.
+- 2026-12-07 — publicaciones atrasadas lanzadas a mano con `fecha_override`, espaciadas 3h: Lenovo IdeaPad 5 Pro (entrada 24/09), Razer Pro Click Mini (29/09), ThinkPad X1 Carbon Gen 13 (01/12), ASUS ProArt PA278CGV (03/12)
+- 2026-11-26 — Logitech G515 TKL (último publicado por el calendario antes del bug de runs retrasados). 78 artículos publicados a 2026-12-07 antes de las 4 atrasadas
+- 2026-07-28 — "Cherry KC 6000 Slim: teclado mecánico compacto para teletrabajo" (analisis, teclados) — publicado automáticamente vía workflow. Instagram pendiente.
 - 2026-07-23 — "Jabra Evolve2 30 SE: auriculares con cable certificados UC para videollamadas" (analisis) — publicado automáticamente vía workflow. Instagram publicado manualmente el 2026-07-28 (falló en el pipeline por timeout CDN, resuelto con el fix de 2026-07-28)
 - 2026-07-21 — "LG UltraGear 34GX90SB-W: OLED 34\" WQHD para el setup de trabajo serio" (analisis) — publicado automáticamente vía workflow. Instagram publicado manualmente el 2026-07-28 (ídem)
 - 2026-07-16 — "Logitech Mobi Fold: ratón compacto plegable para teletrabajo móvil" (analisis) — publicado automáticamente vía workflow. Instagram publicado. Facebook manual
@@ -671,7 +686,7 @@ A partir de ahora, cualquier publicación automática futura disparará el deplo
 - Workflow: `.github/workflows/publicar-automatico.yml`
 - Se ejecuta Dom/Mar/Jue, programado a las 5:35 UTC (7:35 CEST / 6:35 CET) — cron: `35 5 * * 0,2,4` — minuto descuadrado para evitar la congestión del minuto en punto; aun así, los eventos `schedule` quedan en cola de baja prioridad en GitHub Actions y pueden tardar varias horas en ejecutarse (ver nota en "Estado del calendario de publicaciones")
 - Antes de comprobar el calendario, sincroniza `fitzdesk-monitor/data/calendario-publicaciones.json` desde `develop` (fuente real de verdad) — evita que `main` se quede con una copia desfasada (bug detectado y corregido 2026-06-23)
-- Lee `fitzdesk-monitor/data/calendario-publicaciones.json`, busca entrada para hoy
+- Lee `fitzdesk-monitor/data/calendario-publicaciones.json` y publica la entrada pendiente más antigua de los últimos 3 días (con `fecha_override`: solo la fecha exacta). Avisa a Discord de entradas de los últimos 14 días fuera de esa ventana sin publicar (2026-12-07)
 - Si hay publicación: obtiene el borrador desde `develop`, elimina `borrador: true`, renombra el archivo y hace push a `main` (dispara deploy automáticamente)
 - Si falta imagen o frontmatter inválido: notifica a Discord y no publica
 - Para probar: GitHub → Actions → Publicar automático FitzDesk → Run workflow → `fecha_override: YYYY-MM-DD`
@@ -721,7 +736,7 @@ Normas:
 - **Ajustes visuales del carrusel (2026-06-24)**: `autofitLineClamp()` reduce el `font-size` del título (slide 1, 58→36px) y del veredicto (slide 4, 50→28px) mientras el texto desborde su caja (`scrollHeight > clientHeight`, técnica estándar para detectar recorte con `-webkit-line-clamp`), ampliando de 2 a 3 líneas como último recurso antes de dejar que la elipsis de CSS corte. Slides 2 y 3 centrados verticalmente (`justify-content: center`). Slide 1 con degradado oscuro también arriba (no solo abajo) para tapar el texto de marca que trae la foto original de fondo
 - **Bug real encontrado y corregido durante la verificación**: en `autofitVerdict()`, cuando una frase candidata no cabía, el bucle hacía `break` sin volver a fijar en el DOM el último texto que sí cabía — se quedaba puesto el candidato fallido (probado en el DOM antes de comprobar si encajaba), y el recorte de `-webkit-line-clamp` acababa cortando esa versión larga a media palabra con "…", justo el problema que se quería evitar. Corregido fijando siempre `truncated || sentences[0]` al final de la función, independientemente de en qué frase se detuvo el bucle
 - **Mejoras visuales adicionales (2026-06-24)**: degradado superior del slide 1 reforzado (560px, negro opaco hasta el 75%) tras comprobar que la versión anterior dejaba un resto visible del texto de marca de la foto de fondo. Slides 2 y 3 con tres elementos nuevos para llenar el espacio vacío: (1) frase explicativa en gris claro `#9CA3AF` bajo cada pro/contra, generada con Groq a partir del contenido del artículo (`explainItemsWithGroq()`) con fallback a frases genéricas por tipo si Groq falla o el punto es el placeholder de "sin pros/contras"; (2) numeración "2/4" / "3/4" / "4/4" arriba a la derecha en slides 2, 3 y 4; (3) texto "Desliza →" centrado sobre el logo en slides 2 y 3 (no en el 4, que es el último)
-- **Captions generados con IA (2026-06-24)**: `socialPublisher.js` genera el texto de Instagram y Facebook con Groq (`llama-3.3-70b-versatile`, mismo modelo que `analyzer.js`) a partir del frontmatter y el cuerpo del artículo, con una estructura distinta por red (Instagram: gancho + beneficios cortos + veredicto de Fitz + CTA fija + máx. 5 hashtags: Facebook: párrafo introductorio + 3-4 puntos clave + pregunta para comentarios + máx. 2 hashtags, sin URL inventada por la IA — el enlace real se añade después en código). **Si Groq falla o no devuelve nada, cae automáticamente a las plantillas fijas anteriores** (`buildInstagramCaption()`/`buildFacebookCaption()`) en vez de bloquear la publicación — verificado simulando una `GROQ_API_KEY` inválida
+- **Captions generados con IA (2026-06-24)**: `socialPublisher.js` genera el texto de Instagram y Facebook con Groq (mismo modelo que `analyzer.js`, hoy `openai/gpt-oss-120b` vía `groqConfig.js`) a partir del frontmatter y el cuerpo del artículo, con una estructura distinta por red (Instagram: gancho + beneficios cortos + veredicto de Fitz + CTA fija + máx. 5 hashtags: Facebook: párrafo introductorio + 3-4 puntos clave + pregunta para comentarios + máx. 2 hashtags, sin URL inventada por la IA — el enlace real se añade después en código). **Si Groq falla o no devuelve nada, cae automáticamente a las plantillas fijas anteriores** (`buildInstagramCaption()`/`buildFacebookCaption()`) en vez de bloquear la publicación — verificado simulando una `GROQ_API_KEY` inválida
 - **Bug conocido de Groq mitigado**: el modelo mezcla ocasionalmente algún carácter CJK suelto en medio de palabras en español (visto en vivo durante las pruebas: "te伴e" en vez de "te acompañe" — mismo tipo de fallo ya documentado para borradores de `analyzer.js`). `stripStrayCjk()` los elimina como red de seguridad antes de publicar cualquier caption generado con IA
 - **Prompt de frases explicativas mejorado (2026-06-24)**: el prompt de `explainItemsWithGroq()` (slides 2 y 3) generaba frases mecánicas que repetían el punto técnico con otras palabras ("Rueda menos fluida causa frustración"). Reescrito con reglas explícitas (céntrate en el impacto real, no en el dato técnico; máximo 8 palabras; no repitas palabras del punto) y ejemplos buenos/malos — verificado en vivo: "Si eres zurdo busca otra", "La rueda se atasca un poco"
 - **Refactor (2026-06-24)**: la carga de artículo y la generación de captions con Groq (antes duplicadas en `socialPublisher.js`) se movieron a un módulo nuevo, `socialContent.js`, para que tanto `socialPublisher.js` como `socialReviewer.js` puedan reutilizarlas sin crear una dependencia circular entre ambos (el reviewer necesita generar el mismo contenido que el publisher para su modo CLI en solitario, y el publisher necesita llamar al reviewer antes de publicar)

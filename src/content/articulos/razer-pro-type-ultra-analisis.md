@@ -13,7 +13,7 @@ criterios:
   conectividad: 9.0
   durabilidad: 8.5
   calidad_precio: 7.5
-precio: "169€"
+precio: "194,99€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=razer+pro+type+ultra"
 tiempo_lectura: "7 min"
 tipo: "analisis"
@@ -22,7 +22,10 @@ keywords_secundarias:
   - "teclado mecánico silencioso inalámbrico"
   - "teclado mecánico oficina"
   - "Razer teclado teletrabajo"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 194,99€ en PcComponentes.
 
 Razer diseñó el Pro Type Ultra como su propuesta definitiva para el teletrabajador que quiere lo mejor de los teclados mecánicos —el tacto y la durabilidad— sin los elementos que hacen que los mecánicos queden fuera de lugar en un entorno de trabajo: el ruido alto y los colores RGB encendidos. El resultado es un teclado de cuerpo blanco o negro con switches mecánicos silenciosos, inalámbrico para tres dispositivos y batería que, según Razer, dura hasta 214 horas.
 

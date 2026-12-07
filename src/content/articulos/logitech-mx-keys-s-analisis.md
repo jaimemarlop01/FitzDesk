@@ -11,7 +11,7 @@ criterios:
   conectividad: 9.0
   durabilidad: 8.5
   calidad_precio: 7.5
-precio: "87,18€"
+precio: "94,90€"
 enlace_afiliado: "https://www.pccomponentes.com/logitech-mx-keys-s"
 tiempo_lectura: "6 min"
 tipo: "analisis"
@@ -30,7 +30,7 @@ especificaciones:
   Retroiluminacion: "Adaptativa inteligente por luz ambiente"
   Compatibilidad: "Windows, macOS, iPadOS, Android"
   Teclas_especiales: "Teclas de función para flujo de trabajo (Logi Options+)"
-fecha_actualizacion: "2026-09-17"
+fecha_actualizacion: "2026-12-07"
 actualizado: true
 conectividad: "Bluetooth / Logi Bolt (2,4 GHz)"
 cable: "USB-C (para carga)"
@@ -40,7 +40,7 @@ bateria: "hasta 10 días (con retroiluminación) / 5 meses (sin retroiluminació
 formato: "Completo (con numérico)"
 compatible: "Windows, macOS, iPadOS, Android"
 ---
-> 📅 **Artículo actualizado en junio de 2026**: Precio actualizado a 74,95€ en PcComponentes. Puntuación revisada a 8.0/10.
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 94,90€ en PcComponentes. Puntuación revisada a 8.0/10.
 
 El Logitech MX Keys S es el teclado de referencia para quien busca comodidad antes que sensación mecánica: teclas de perfil bajo con cavidad esférica, retroiluminación adaptativa, Easy-Switch para tres dispositivos y hasta 5 meses de batería sin recargar. La opción de membrana más sólida en el segmento de 70-120€.
 

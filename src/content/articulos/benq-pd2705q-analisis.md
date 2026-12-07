@@ -13,7 +13,7 @@ criterios:
   conectividad: 9.0
   cuidado_ocular: 9.0
   calidad_precio: 8.5
-precio: "299,00€"
+precio: "300€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=BenQ+PD2705Q"
 tiempo_lectura: "7 min"
 tipo: "analisis"
@@ -30,7 +30,10 @@ puertos: "USB-C 65W, HDMI 2.0, DisplayPort 1.4, 4x USB-A 3.0"
 brillo: "350 nits"
 hdr: "No"
 usb_c_vatios: "65W"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 300€ en PcComponentes.
 
 Los monitores para diseño y trabajo creativo tienen un requisito que los de productividad general no siempre cubren: la fidelidad del color. El BenQ PD2705Q es el miembro más accesible de la familia Creative Pro de BenQ, una línea diseñada para profesionales que necesitan que lo que ven en pantalla coincida con lo que se imprime o publica. Con validación Pantone, DICOM y 100% sRGB en un panel IPS QHD de 27", a 299€, la propuesta es seria.
 

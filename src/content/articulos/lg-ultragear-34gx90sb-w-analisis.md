@@ -12,7 +12,7 @@ criterios:
   conectividad: 8.0
   cuidado_ocular: 7.5
   calidad_precio: 6.5
-precio: "824,99€"
+precio: "810,95€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=lg+ultragear+34gx90sb-w"
 tiempo_lectura: "6 min"
 tipo: "analisis"
@@ -22,7 +22,7 @@ keywords_secundarias:
   - "WebOS"
   - "teletrabajo"
 imagen_thumb: "/images/articulos/lg-ultragear-34gx90sb-w-analisis-thumb.webp"
-fecha_actualizacion: "2026-09-17"
+fecha_actualizacion: "2026-12-07"
 actualizado: true
 tamano: "34 pulgadas"
 puertos: "HDMI 2.1, DisplayPort 1.4, USB-C (65W)"
@@ -30,7 +30,7 @@ resolucion: "WQHD (3440×1440)"
 panel: "OLED"
 frecuencia: "240 Hz"
 ---
-> 📅 **Artículo actualizado en julio de 2026**: Precio actualizado a 999€ en PcComponentes. Puntuación revisada a 8.5/10.
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 810,95€ en PcComponentes. Puntuación revisada a 8.5/10.
 
 El mercado de monitores para trabajadores remotos es cada vez más competitivo, con opciones que van desde las más básicas hasta las más avanzadas. En este contexto, LG ha lanzado el UltraGear 34GX90SB-W, un monitor OLED de 34 pulgadas con resolución WQHD y una frecuencia de refresco de 240 Hz. El producto combina calidad de imagen y características técnicas avanzadas, lo que lo hace atractivo para quienes buscan mejorar su experiencia de trabajo en casa.
 

@@ -12,7 +12,7 @@ criterios:
   compatibilidad: 9.0
   sonido_imagen: 8.5
   calidad_precio: 8.5
-precio: "89,99€"
+precio: "92,99€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=jabra+evolve2+30"
 conectividad: "USB-A / mini-jack 3.5mm"
 cable: "Con cable"
@@ -25,7 +25,10 @@ keywords_secundarias:
   - "Jabra Evolve2 30 SE"
   - "auriculares para teletrabajo"
 imagen_thumb: "/images/articulos/jabra-evolve2-30-se-analisis-thumb.webp"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 92,99€ en PcComponentes.
 > 📅 **Artículo revisado en julio de 2026**: Puntuación actualizada a 8.5/10 con nueva rúbrica editorial.
 
 

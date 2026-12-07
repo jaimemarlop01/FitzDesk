@@ -13,7 +13,7 @@ criterios:
   conectividad: 9.0
   durabilidad: 8.0
   calidad_precio: 7.5
-precio: "99€"
+precio: "90,99€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=logitech+mx+keys+mini"
 tiempo_lectura: "6 min"
 tipo: "analisis"
@@ -22,7 +22,10 @@ keywords_secundarias:
   - "teclado 65% inalámbrico trabajo"
   - "MX Keys Mini vs MX Keys S"
   - "teclado compacto Bluetooth retroiluminación"
+fecha_actualizacion: "2026-12-07"
+actualizado: true
 ---
+> 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 90,99€ en PcComponentes.
 
 El Logitech MX Keys S (analizado previamente en FitzDesk) es uno de los mejores teclados de membrana para teletrabajo. Pero tiene un problema evidente para quienes trabajan en mesas pequeñas o quieren un setup minimalista: mide 43 cm de ancho con el teclado numérico. El MX Keys Mini resuelve ese problema ofreciendo la misma experiencia de escritura en un formato 65% —sin teclado numérico y con teclas de función en capa secundaria— que mide apenas 29,6 cm.
 
