@@ -32,7 +32,7 @@ Sigue siendo el mejor ratón de productividad del mercado. El scroll magnético 
 ### Mejor relación calidad-precio: Logitech MX Anywhere 3S — ~60€ — 8.6/10
 El ratón compacto para quien trabaja en varios sitios. Sensor Darkfield que funciona sobre cualquier superficie (incluso cristal), SmartWheel y tres dispositivos a 60€. Una de las mejores compras de la categoría.
 
-### Mejor presupuesto: Logitech Signature M650 — ~35€ — 8.5/10
+### Mejor presupuesto: Logitech Signature M650 — ~35€ — 7.8/10
 El ratón silencioso más completo por debajo de 40€. SmartWheel, Bluetooth y 24 meses de batería. Para manos grandes, el M650 L o el M750 son la versión correcta.
 
 ### Mejor ergonómico: Kensington Pro Fit Ergo — ~45€ — 8.0/10
@@ -100,7 +100,7 @@ Pantalla OLED en la gama de 700€. La mejor pantalla por precio en portátiles 
 ## 🎧 Accesorios — los que más han marcado la diferencia en 2026
 
 ### Iluminación: BenQ ScreenBar Plus — ~129€ — 8.5/10
-La barra de luz para monitor que elimina los reflejos en pantalla y tiene mando inalámbrico. El accesorio que más diferencia hace en la fatiga visual.
+La barra de luz para monitor que elimina los reflejos en pantalla y se controla con un mando de sobremesa. El accesorio que más diferencia hace en la fatiga visual.
 
 ### Auriculares certificados: Jabra Evolve2 30 SE — ~90€ — 8.5/10
 Auriculares con cable certificados para UC y Teams. Para quien pasa muchas horas en videollamadas.
@@ -112,7 +112,7 @@ El hub USB-C más completo por debajo de 50€. Ocho puertos sin sobrecalentar.
 
 ## El setup completo recomendado para 2026
 
-**Setup de 500€:** Monitor AOC Q27P3CV (300€) + Logitech Signature M650 (35€) + Logitech MX Keys Mini (100€) + BenQ ScreenBar estándar (65€)
+**Setup de unos 530€:** Monitor AOC Q27P3CV (300€) + Logitech Signature M650 (35€) + Logitech MX Keys Mini (100€) + BenQ ScreenBar estándar (99€)
 
 **Setup de 800€:** Monitor AOC U27P2A (279€) + Logitech MX Anywhere 3S (60€) + Logitech MX Keys S (100€) + BenQ ScreenBar Plus (129€) + Anker 655 (45€)
 
