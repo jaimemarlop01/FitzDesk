@@ -1,246 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://www.xataka.com/espacio/bepicolombo-llega-a-mercurio-sonda-europeo-japonesa-esta-orbita-se-prepara-para-separarse-dos",
-      "url": "https://www.xataka.com/espacio/bepicolombo-llega-a-mercurio-sonda-europeo-japonesa-esta-orbita-se-prepara-para-separarse-dos",
-      "titleHash": "4058783727b060529325ec854771c8e0",
-      "ts": 1795456678379
-    },
-    {
-      "id": "https://hardzone.es/ofertas/amazon/monitores-1126/",
-      "url": "https://hardzone.es/ofertas/amazon/monitores-1126/",
-      "titleHash": "05e3c1aaea832d70b45358c6156ba9e8",
-      "ts": 1795456679774
-    },
-    {
-      "id": "https://hardzone.es/noticias/perifericos/microsoft-patente-sticks-intercambiables-mando/",
-      "url": "https://hardzone.es/noticias/perifericos/microsoft-patente-sticks-intercambiables-mando/",
-      "titleHash": "7c45414f6ce78611943f5810cad64134",
-      "ts": 1795456679775
-    },
-    {
-      "id": "https://hardzone.es/noticias/equipos/huang-jensen-nvidia-acciones-despues-dias-dimitir/",
-      "url": "https://hardzone.es/noticias/equipos/huang-jensen-nvidia-acciones-despues-dias-dimitir/",
-      "titleHash": "376ae83b581c766578202d0a21f531c2",
-      "ts": 1795456679776
-    },
-    {
-      "id": "https://hardzone.es/noticias/juegos/motorstorm-volver-pc-tecnologia-grafica-driveclub/",
-      "url": "https://hardzone.es/noticias/juegos/motorstorm-volver-pc-tecnologia-grafica-driveclub/",
-      "titleHash": "7ccc781cbe57b0af0aee9c0ff5016f5f",
-      "ts": 1795456679776
-    },
-    {
-      "id": "https://hardzone.es/noticias/juegos/gta-vi-primer-parche-ps5-xbox-actualizacion/",
-      "url": "https://hardzone.es/noticias/juegos/gta-vi-primer-parche-ps5-xbox-actualizacion/",
-      "titleHash": "804b10efabf6608348b5310c20218b54",
-      "ts": 1795456679777
-    },
-    {
-      "id": "https://hardzone.es/noticias/tarjetas-graficas/corsair-thermalprotect-pinprotect-protege-grafica/",
-      "url": "https://hardzone.es/noticias/tarjetas-graficas/corsair-thermalprotect-pinprotect-protege-grafica/",
-      "titleHash": "9bd7654aa652c3c9a69d41931002cf0e",
-      "ts": 1795456680212
-    },
-    {
-      "id": "https://hardzone.es/ofertas/amazon/monitor-gaming-aoc-24g4zr-1126/",
-      "url": "https://hardzone.es/ofertas/amazon/monitor-gaming-aoc-24g4zr-1126/",
-      "titleHash": "7ab10ec26eae61c9cbec79d57f98f6ca",
-      "ts": 1795456681715
-    },
-    {
-      "id": "https://hardzone.es/noticias/juegos/activision-patente-chat-voz-discord-reacciones-npc/",
-      "url": "https://hardzone.es/noticias/juegos/activision-patente-chat-voz-discord-reacciones-npc/",
-      "titleHash": "8861ef2a8ae4208fd4af290b52baff88",
-      "ts": 1795456681744
-    },
-    {
-      "id": "https://hardzone.es/noticias/componentes/futuro-ssd-ejecutar-ia-directamente-unidad/",
-      "url": "https://hardzone.es/noticias/componentes/futuro-ssd-ejecutar-ia-directamente-unidad/",
-      "titleHash": "72b357f1e5eb7a8a64f785e558b49502",
-      "ts": 1795456681836
-    },
-    {
-      "id": "https://hardzone.es/noticias/equipos/supersega-sss-consola-retro-sega-dst-bench/",
-      "url": "https://hardzone.es/noticias/equipos/supersega-sss-consola-retro-sega-dst-bench/",
-      "titleHash": "9fa04c12b92b13639a4d1267cf547bca",
-      "ts": 1795456681866
-    },
-    {
-      "id": "https://hardzone.es/noticias/equipos/sony-patente-collar-aire-inmersion-videojuegos/",
-      "url": "https://hardzone.es/noticias/equipos/sony-patente-collar-aire-inmersion-videojuegos/",
-      "titleHash": "1a9a51cfad606bf8db79aff804496cb3",
-      "ts": 1795456681867
-    },
-    {
-      "id": "https://hardzone.es/noticias/equipos/nuevo-procesador-intel-consolasa-portatiles-arc-g3-play/",
-      "url": "https://hardzone.es/noticias/equipos/nuevo-procesador-intel-consolasa-portatiles-arc-g3-play/",
-      "titleHash": "9bda6d1ab6c30bd83d0a00f8f52c246d",
-      "ts": 1795456681926
-    },
-    {
-      "id": "https://hardzone.es/reportajes/que-es/deepseek/",
-      "url": "https://hardzone.es/reportajes/que-es/deepseek/",
-      "titleHash": "bc0840b3251ed59ee55bc86b4856a7b3",
-      "ts": 1795456682056
-    },
-    {
-      "id": "https://hardzone.es/ofertas/amazon/microsd-128gb-1126/",
-      "url": "https://hardzone.es/ofertas/amazon/microsd-128gb-1126/",
-      "titleHash": "a3015edbb44f2f585bcced737c1c312c",
-      "ts": 1795456682097
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/casi-40-minifiguras-imponente-set-lego-star-wars-estrella-muerte-cargada-detalles-que-no-se-pierde-black-friday",
-      "url": "https://www.xataka.com/seleccion/casi-40-minifiguras-imponente-set-lego-star-wars-estrella-muerte-cargada-detalles-que-no-se-pierde-black-friday",
-      "titleHash": "01b10a065a96c29c23b51a4d71ab707b",
-      "ts": 1795541748190
-    },
-    {
-      "id": "https://www.xataka.com/entrevistas/jimmy-wales-fundador-wikipedia-premio-xataka-leyenda-2026-le-caigo-bien-a-gente-tech-bros-no-suelen-caer-bien",
-      "url": "https://www.xataka.com/entrevistas/jimmy-wales-fundador-wikipedia-premio-xataka-leyenda-2026-le-caigo-bien-a-gente-tech-bros-no-suelen-caer-bien",
-      "titleHash": "345cbcfc547e81da43a8b4555753a044",
-      "ts": 1795541748192
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/robot-aspirador-que-sube-escalones-se-limpia-solo-desploma-su-precio-amazon-black-friday",
-      "url": "https://www.xataka.com/seleccion/robot-aspirador-que-sube-escalones-se-limpia-solo-desploma-su-precio-amazon-black-friday",
-      "titleHash": "26cd6b0ce43056a28002a6662a954f00",
-      "ts": 1795541748192
-    },
-    {
-      "id": "https://www.xataka.com/empresas-y-economia/resurgir-jensen-huang-nvidia-apoyo-trump-tiene-precio-a-china-no-le-van-a-pasar",
-      "url": "https://www.xataka.com/empresas-y-economia/resurgir-jensen-huang-nvidia-apoyo-trump-tiene-precio-a-china-no-le-van-a-pasar",
-      "titleHash": "45552d6ba8268d7b5179268867de1c22",
-      "ts": 1795541748193
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/remate-final-black-friday-leroy-merlin-descuentos-50-electrodomesticos-calefaccion",
-      "url": "https://www.xataka.com/seleccion/remate-final-black-friday-leroy-merlin-descuentos-50-electrodomesticos-calefaccion",
-      "titleHash": "f2f0d9a5eb6f29f24cef4206a3c67b20",
-      "ts": 1795541748195
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/carrefour-celebra-su-black-friday-dejando-esta-tele-miniled-65-pulgadas-a-precio-outlet-ahora-cuesta-500-euros",
-      "url": "https://www.xataka.com/seleccion/carrefour-celebra-su-black-friday-dejando-esta-tele-miniled-65-pulgadas-a-precio-outlet-ahora-cuesta-500-euros",
-      "titleHash": "7211736d7dae9ac7d87cbdebd8c89314",
-      "ts": 1795541748195
-    },
-    {
-      "id": "https://www.xataka.com/analisis/msi-edgemesa-n1x-nvidia-rtx-spark-analisis-caracteristicas-precio-especificaciones",
-      "url": "https://www.xataka.com/analisis/msi-edgemesa-n1x-nvidia-rtx-spark-analisis-caracteristicas-precio-especificaciones",
-      "titleHash": "9e38bbfef08f9c7036b7d4b33cf56f0a",
-      "ts": 1795541748196
-    },
-    {
-      "id": "https://www.xataka.com/movilidad/a-63-asturias-lleva-casi-tres-decadas-obras-todavia-quedan-12-5-km-cuello-botella-que-no-acaba",
-      "url": "https://www.xataka.com/movilidad/a-63-asturias-lleva-casi-tres-decadas-obras-todavia-quedan-12-5-km-cuello-botella-que-no-acaba",
-      "titleHash": "c53e3d26598b09f8ddbefbe4c2110a19",
-      "ts": 1795541748197
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/movil-top-samsung-baja-precio-regalo-ano-garantia-adicional-asi-su-nueva-oferta-black-friday",
-      "url": "https://www.xataka.com/seleccion/movil-top-samsung-baja-precio-regalo-ano-garantia-adicional-asi-su-nueva-oferta-black-friday",
-      "titleHash": "6ff90eb7b530d2b7ecaf44a61d9956fe",
-      "ts": 1795541748198
-    },
-    {
-      "id": "https://www.xataka.com/movilidad/gobierno-prorroga-ayudas-al-transporte-publico-durante-2027-1-213-millones-para-mantener-descuentos-tren-autobus",
-      "url": "https://www.xataka.com/movilidad/gobierno-prorroga-ayudas-al-transporte-publico-durante-2027-1-213-millones-para-mantener-descuentos-tren-autobus",
-      "titleHash": "044d8708b2205f4322bed84c32246f93",
-      "ts": 1795541748199
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/mejor-oferta-black-friday-auriculares-solo-estara-disponible-durante-unas-horas",
-      "url": "https://www.xataka.com/seleccion/mejor-oferta-black-friday-auriculares-solo-estara-disponible-durante-unas-horas",
-      "titleHash": "24068a44368d07c3499e5a831ed64a29",
-      "ts": 1795541748200
-    },
-    {
-      "id": "https://www.xataka.com/robotica-e-ia/china-se-hizo-hueco-regalando-sus-modelos-ia-para-competir-openai-anthropic-z-ai-lanza-glm-5-4-primero-pago",
-      "url": "https://www.xataka.com/robotica-e-ia/china-se-hizo-hueco-regalando-sus-modelos-ia-para-competir-openai-anthropic-z-ai-lanza-glm-5-4-primero-pago",
-      "titleHash": "f6023b5459e610f41032b8a749e95ed5",
-      "ts": 1795541748201
-    },
-    {
-      "id": "https://www.xataka.com/videojuegos/tele-libros-redes-sociales-gta-vi-agujero-negro-gente-pasa-tiempo-ellos-que-atracando-bancos",
-      "url": "https://www.xataka.com/videojuegos/tele-libros-redes-sociales-gta-vi-agujero-negro-gente-pasa-tiempo-ellos-que-atracando-bancos",
-      "titleHash": "48fb2149c2165366ced4d05fe0a35843",
-      "ts": 1795541748202
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/aprovecha-descuentos-60-electrodomesticos-gracias-al-black-friday-aeg",
-      "url": "https://www.xataka.com/seleccion/aprovecha-descuentos-60-electrodomesticos-gracias-al-black-friday-aeg",
-      "titleHash": "9027907edac8b3e1a29263166ff1a317",
-      "ts": 1795541748205
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/este-smartwatch-que-me-compraria-durante-black-friday-diseno-se-parece-a-apple-watch-tiene-mucha-autonomia",
-      "url": "https://www.xataka.com/seleccion/este-smartwatch-que-me-compraria-durante-black-friday-diseno-se-parece-a-apple-watch-tiene-mucha-autonomia",
-      "titleHash": "5b38faab63a1c4400de285088b61465a",
-      "ts": 1795541748206
-    },
-    {
-      "id": "https://www.xataka.com/televisores/mejor-televisor-2026-microrgb-no-oled-batalla-televisor-gama-alta-necesita-explicacion",
-      "url": "https://www.xataka.com/televisores/mejor-televisor-2026-microrgb-no-oled-batalla-televisor-gama-alta-necesita-explicacion",
-      "titleHash": "1beb67555710e63cef2a391bd138b2cc",
-      "ts": 1795541748207
-    },
-    {
-      "id": "https://www.xataka.com/robotica-e-ia/jefe-ia-meta-duda-que-podamos-controlar-superinteligencia-1-000-veces-inteligente-hay-quien-llama-locura-mierda",
-      "url": "https://www.xataka.com/robotica-e-ia/jefe-ia-meta-duda-que-podamos-controlar-superinteligencia-1-000-veces-inteligente-hay-quien-llama-locura-mierda",
-      "titleHash": "85aab93a03d6f654439229be937328bd",
-      "ts": 1795541748209
-    },
-    {
-      "id": "https://www.xataka.com/ingenieria-y-megaconstrucciones/m-50-agua-lleva-casi-dos-decadas-construyendose-madrid-agua-nunca-deje-llegar-obra-encara-su-recta-final",
-      "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/m-50-agua-lleva-casi-dos-decadas-construyendose-madrid-agua-nunca-deje-llegar-obra-encara-su-recta-final",
-      "titleHash": "b076cba1421f7f6c32407282d08451a2",
-      "ts": 1795541748209
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/lidl-comienza-su-black-friday-ofertas-televisores-128-euros-pantallas-75-pulgadas",
-      "url": "https://www.xataka.com/seleccion/lidl-comienza-su-black-friday-ofertas-televisores-128-euros-pantallas-75-pulgadas",
-      "titleHash": "33c2c96196daa930609d125b5607dfcc",
-      "ts": 1795541748210
-    },
-    {
-      "id": "https://www.xataka.com/magnet/alemania-acaba-lanzar-advertencia-rusia-tendria-almacen-moscu-parecido-al-boton-apagado-civilizacion-moderna",
-      "url": "https://www.xataka.com/magnet/alemania-acaba-lanzar-advertencia-rusia-tendria-almacen-moscu-parecido-al-boton-apagado-civilizacion-moderna",
-      "titleHash": "031d9522fbc557a3efa6877f8bf087d5",
-      "ts": 1795541748211
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/diseno-que-no-pasa-desapercibido-estuche-que-puedes-usar-como-microfono-nothing-ear-3-caen-a-su-nuevo-minimo-historico",
-      "url": "https://www.xataka.com/seleccion/diseno-que-no-pasa-desapercibido-estuche-que-puedes-usar-como-microfono-nothing-ear-3-caen-a-su-nuevo-minimo-historico",
-      "titleHash": "6b0c83b6d86bb6fc0f632a2811c8043f",
-      "ts": 1795541748214
-    },
-    {
-      "id": "https://www.xataka.com/robotica-e-ia/no-se-que-movil-quiero-se-como-quiero-asi-uso-chatgpt-para-encontrar-chollos-este-black-friday",
-      "url": "https://www.xataka.com/robotica-e-ia/no-se-que-movil-quiero-se-como-quiero-asi-uso-chatgpt-para-encontrar-chollos-este-black-friday",
-      "titleHash": "7096dab983f1060a8cf980ff6da02f42",
-      "ts": 1795541748214
-    },
-    {
-      "id": "https://www.xataka.com/espacio/sistema-solar-hay-objetos-que-no-se-mueven-como-deberian-estos-cientificos-le-echan-culpa-a-planeta-que-no-hemos-sabido-ver",
-      "url": "https://www.xataka.com/espacio/sistema-solar-hay-objetos-que-no-se-mueven-como-deberian-estos-cientificos-le-echan-culpa-a-planeta-que-no-hemos-sabido-ver",
-      "titleHash": "66cfc4f81191d6c9368d9479db45497a",
-      "ts": 1795541748216
-    },
-    {
-      "id": "https://www.xataka.com/magnet/permisos-nacimiento-20-semanas-duelo-10-dias-plena-campana-electoral-gobierno-ha-metido-sexta-politica-social",
-      "url": "https://www.xataka.com/magnet/permisos-nacimiento-20-semanas-duelo-10-dias-plena-campana-electoral-gobierno-ha-metido-sexta-politica-social",
-      "titleHash": "9c0455f188f91893d2044865130da7ac",
-      "ts": 1795541748217
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/gangas-dia-hoy-24-noviembre-amazon-pccomponentes",
-      "url": "https://www.xataka.com/seleccion/gangas-dia-hoy-24-noviembre-amazon-pccomponentes",
-      "titleHash": "a0b513ab797cc8e52e57d58c5a09cd04",
-      "ts": 1795541748218
-    },
-    {
       "id": "https://www.xataka.com/empresas-y-economia/va-a-ser-locura-elon-musk-advierte-que-atasco-centros-datos-dejara-a-ia-dinero-para-pagar-sus-deudas",
       "url": "https://www.xataka.com/empresas-y-economia/va-a-ser-locura-elon-musk-advierte-que-atasco-centros-datos-dejara-a-ia-dinero-para-pagar-sus-deudas",
       "titleHash": "10d43cfa8f6a95d146afb4b868adce9e",
@@ -2999,6 +2759,246 @@
       "url": "https://www.google.com/url",
       "titleHash": "22cc09d96e078bc65d66e32bbfb5e802",
       "ts": 1796571271489
+    },
+    {
+      "id": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
+      "url": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
+      "titleHash": "feafe71f7a9000dc8479f128fe1d4951",
+      "ts": 1796670353022
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/aldi-trae-miercoles-9-diciembre-mochila-cabina-27-5-litros-14-99-euros-pensada-para-viajar-facturar",
+      "url": "https://www.xataka.com/seleccion/aldi-trae-miercoles-9-diciembre-mochila-cabina-27-5-litros-14-99-euros-pensada-para-viajar-facturar",
+      "titleHash": "f46db94853e2d9e0b7e3b94e5e005a71",
+      "ts": 1796670353027
+    },
+    {
+      "id": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
+      "url": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
+      "titleHash": "6773cc108969c6b075a375bc7e683034",
+      "ts": 1796670353104
+    },
+    {
+      "id": "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo",
+      "url": "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo",
+      "titleHash": "2ea63e49d9b2227a27061904ea6216ab",
+      "ts": 1796670353111
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/estos-auriculares-buenos-bonitos-muy-baratos-29-99-euros-descuento-57-regalo-perfecto-para-navidad",
+      "url": "https://www.xataka.com/seleccion/estos-auriculares-buenos-bonitos-muy-baratos-29-99-euros-descuento-57-regalo-perfecto-para-navidad",
+      "titleHash": "2a9320d2fb31a18fe2a7410ee0aded99",
+      "ts": 1796670353118
+    },
+    {
+      "id": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
+      "url": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
+      "titleHash": "01ed6dc1688f52861799f8a9f80ea8e3",
+      "ts": 1796670353121
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/lidl-pone-a-venta-hoy-palomitero-dos-uno-brazo-agitador-electrico-25-euros",
+      "url": "https://www.xataka.com/seleccion/lidl-pone-a-venta-hoy-palomitero-dos-uno-brazo-agitador-electrico-25-euros",
+      "titleHash": "a26fc1e25063c53e3f74bf4efc08ad0d",
+      "ts": 1796670353127
+    },
+    {
+      "id": "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
+      "url": "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
+      "titleHash": "c2624e3cc699c056af937f48e00da6fc",
+      "ts": 1796670353130
+    },
+    {
+      "id": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
+      "url": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
+      "titleHash": "61172de8ce1c8bfa257ad72c9b6d3369",
+      "ts": 1796670353142
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/quieres-movil-que-haga-buenas-fotos-esta-seria-mi-eleccion-google-pixel-que-vuelve-oferta-black-friday",
+      "url": "https://www.xataka.com/seleccion/quieres-movil-que-haga-buenas-fotos-esta-seria-mi-eleccion-google-pixel-que-vuelve-oferta-black-friday",
+      "titleHash": "ac9e974c94d50e7aafcfe65419907b65",
+      "ts": 1796670353147
+    },
+    {
+      "id": "https://www.xataka.com/empresas-y-economia/amancio-ortega-supera-a-bernard-arnault-cierra-ano-mucho-que-celebrar-convertirse-mayor-fortuna-europa",
+      "url": "https://www.xataka.com/empresas-y-economia/amancio-ortega-supera-a-bernard-arnault-cierra-ano-mucho-que-celebrar-convertirse-mayor-fortuna-europa",
+      "titleHash": "88d195257081edadff0413cf977a2122",
+      "ts": 1796670353181
+    },
+    {
+      "id": "https://www.xataka.com/seguridad/cni-descarta-riesgos-inmediatos-hallazgo-anthropic-cifrado-que-le-preocupa-calendario",
+      "url": "https://www.xataka.com/seguridad/cni-descarta-riesgos-inmediatos-hallazgo-anthropic-cifrado-que-le-preocupa-calendario",
+      "titleHash": "faa414fc6b4970ed855a22941fb47d06",
+      "ts": 1796670353196
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/esta-tele-miniled-enorme-85-pulgadas-esta-casi-a-mitad-precio-ideal-para-cine-gaming-su-panel-antirreflejos",
+      "url": "https://www.xataka.com/seleccion/esta-tele-miniled-enorme-85-pulgadas-esta-casi-a-mitad-precio-ideal-para-cine-gaming-su-panel-antirreflejos",
+      "titleHash": "fb715943be7135736488613250fc6483",
+      "ts": 1796670353261
+    },
+    {
+      "id": "https://www.xataka.com/magnet/efecto-halo-votos-a-partidos-anti-inmigracion-no-aumentan-zonas-poblacion-migrante",
+      "url": "https://www.xataka.com/magnet/efecto-halo-votos-a-partidos-anti-inmigracion-no-aumentan-zonas-poblacion-migrante",
+      "titleHash": "78ed62630aaf5eda8046e9a9f0f71a36",
+      "ts": 1796670353274
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/estos-auriculares-sony-cuestan-89-euros-muy-comodos-nunca-han-estado-baratos",
+      "url": "https://www.xataka.com/seleccion/estos-auriculares-sony-cuestan-89-euros-muy-comodos-nunca-han-estado-baratos",
+      "titleHash": "5305611c1c500d3eb933b91fbc5a133b",
+      "ts": 1796670353291
+    },
+    {
+      "id": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
+      "url": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
+      "titleHash": "9f38037b93eb1e2843392865136773ca",
+      "ts": 1796670353301
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/controlar-tus-cortinas-a-distancia-muy-sencillo-este-invento-facil-instalar-obras",
+      "url": "https://www.xataka.com/seleccion/controlar-tus-cortinas-a-distancia-muy-sencillo-este-invento-facil-instalar-obras",
+      "titleHash": "3d2e52572579965db242c78f608cb533",
+      "ts": 1796670353318
+    },
+    {
+      "id": "https://www.xataka.com/movilidad/china-completa-diseno-cr450-600-000-km-pruebas-aspira-a-tener-tren-rapido-mundo-servicio",
+      "url": "https://www.xataka.com/movilidad/china-completa-diseno-cr450-600-000-km-pruebas-aspira-a-tener-tren-rapido-mundo-servicio",
+      "titleHash": "3490f04952a8fc70cb3267c75cb1806d",
+      "ts": 1796670353320
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/movil-que-compraria-priorizando-bateria-precio-esta-fabricado-xiaomi-tiene-pantalla-1-5k",
+      "url": "https://www.xataka.com/seleccion/movil-que-compraria-priorizando-bateria-precio-esta-fabricado-xiaomi-tiene-pantalla-1-5k",
+      "titleHash": "a366c1a3acc67735dac2b8c2c53dc0fc",
+      "ts": 1796670353323
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/trabajo-personal-tengo-media-vida-mi-portatil-movil-estas-tres-herramientas-que-uso-para-protegerlos",
+      "url": "https://www.xataka.com/seleccion/trabajo-personal-tengo-media-vida-mi-portatil-movil-estas-tres-herramientas-que-uso-para-protegerlos",
+      "titleHash": "8bffe73e7d69385506157e0a8a17c7a7",
+      "ts": 1796670353346
+    },
+    {
+      "id": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+      "url": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+      "titleHash": "c33b08e1353ddd931c3e1da4d477afbc",
+      "ts": 1796670353348
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/llegan-ofertas-amazon-echo-navidad-asi-nuevos-precios-gama-altavoces-inteligentes-alexa",
+      "url": "https://www.xataka.com/seleccion/llegan-ofertas-amazon-echo-navidad-asi-nuevos-precios-gama-altavoces-inteligentes-alexa",
+      "titleHash": "63fd94d0a4faaeff32e8294db24d977e",
+      "ts": 1796670353388
+    },
+    {
+      "id": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
+      "url": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
+      "titleHash": "d92fd3168a3b3620c8d30d57f9e533cc",
+      "ts": 1796670353390
+    },
+    {
+      "id": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai",
+      "url": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai",
+      "titleHash": "819295d8d58b8f884cfb30b3588136e4",
+      "ts": 1796670353392
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/gangas-dia-hoy-lunes-7-diciembre-ofertas-top-moviles-teles-videojuegos",
+      "url": "https://www.xataka.com/seleccion/gangas-dia-hoy-lunes-7-diciembre-ofertas-top-moviles-teles-videojuegos",
+      "titleHash": "e245c75dd34367513fb92656a6955e09",
+      "ts": 1796670353397
+    },
+    {
+      "id": "https://www.xataka.com/seguridad/carrera-secreta-nsa-para-frenar-a-ia-no-hay-forma-mantener-monopolio-matematicas",
+      "url": "https://www.xataka.com/seguridad/carrera-secreta-nsa-para-frenar-a-ia-no-hay-forma-mantener-monopolio-matematicas",
+      "titleHash": "d31eedb180dcfa37d3df01c753c9ba53",
+      "ts": 1796670353398
+    },
+    {
+      "id": "https://www.xataka.com/magnet/iban-a-llevar-agua-a-aldea-galicia-acabaron-encontrando-3-400-monedas-romanas-enterradas-hace-1-600-anos",
+      "url": "https://www.xataka.com/magnet/iban-a-llevar-agua-a-aldea-galicia-acabaron-encontrando-3-400-monedas-romanas-enterradas-hace-1-600-anos",
+      "titleHash": "fec98e936d11bb77b1acc7ba2d970c22",
+      "ts": 1796670353401
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/novedad-lidl-disponible-11-99-euros-este-calefactor-ceramico-compacto-consumo-que-no-dispara-factura-luz",
+      "url": "https://www.xataka.com/seleccion/novedad-lidl-disponible-11-99-euros-este-calefactor-ceramico-compacto-consumo-que-no-dispara-factura-luz",
+      "titleHash": "b98e6c97866ecd8b779bfa12b60a0a40",
+      "ts": 1796670353407
+    },
+    {
+      "id": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
+      "url": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
+      "titleHash": "57a3f1cbbaeb8c930c248a4733cced91",
+      "ts": 1796670353416
+    },
+    {
+      "id": "https://www.xataka.com/seleccion/ultimos-dias-ikea-rebajada-a-19-99-euros-solucion-2-1-que-ganas-espacio-mesa-trabajo-a-par-que-elevas-pantalla-pc",
+      "url": "https://www.xataka.com/seleccion/ultimos-dias-ikea-rebajada-a-19-99-euros-solucion-2-1-que-ganas-espacio-mesa-trabajo-a-par-que-elevas-pantalla-pc",
+      "titleHash": "c947129ff4553b874db3057464c7250d",
+      "ts": 1796670353420
+    },
+    {
+      "id": "https://hardzone.es/noticias/juegos/battlefield-6-apex-legends-steam-deck/",
+      "url": "https://hardzone.es/noticias/juegos/battlefield-6-apex-legends-steam-deck/",
+      "titleHash": "2aa61d82c714fca70a40f335c1ed9468",
+      "ts": 1796670354929
+    },
+    {
+      "id": "https://hardzone.es/noticias/tarjetas-graficas/tarjeta-grafica-gtx-970-8-gb-vram-plancha-ropa/",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/tarjeta-grafica-gtx-970-8-gb-vram-plancha-ropa/",
+      "titleHash": "b4ae74d0817f0bfb58274d4cd5537cba",
+      "ts": 1796670354959
+    },
+    {
+      "id": "https://hardzone.es/noticias/juegos/the-elder-scrolls-vi-sentinel-primeras-impresiones/",
+      "url": "https://hardzone.es/noticias/juegos/the-elder-scrolls-vi-sentinel-primeras-impresiones/",
+      "titleHash": "2029f75254c94b754f0266450456b091",
+      "ts": 1796670354970
+    },
+    {
+      "id": "https://hardzone.es/noticias/componentes/fabricacion-discos-duros-ilimitados-ia/",
+      "url": "https://hardzone.es/noticias/componentes/fabricacion-discos-duros-ilimitados-ia/",
+      "titleHash": "8c31a4b7ad3e5aa2f7d1dac261b83572",
+      "ts": 1796670354989
+    },
+    {
+      "id": "https://hardzone.es/noticias/perifericos/tcl-thunderbird-32u8b-monitor/",
+      "url": "https://hardzone.es/noticias/perifericos/tcl-thunderbird-32u8b-monitor/",
+      "titleHash": "6724446ce34ac3c3eba5567343d46be5",
+      "ts": 1796670355009
+    },
+    {
+      "id": "https://hardzone.es/noticias/equipos/anbernic-47g1-consola-retro-portatil-emula-ps2/",
+      "url": "https://hardzone.es/noticias/equipos/anbernic-47g1-consola-retro-portatil-emula-ps2/",
+      "titleHash": "0fce2a46ab5d51ba00386bead2502d55",
+      "ts": 1796670355031
+    },
+    {
+      "id": "https://hardzone.es/noticias/tarjetas-graficas/amd-dlss-fsr-tarjetas-graficas-radeon/",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/amd-dlss-fsr-tarjetas-graficas-radeon/",
+      "titleHash": "e9cc2770dd24d91cc74247c568d85630",
+      "ts": 1796670355047
+    },
+    {
+      "id": "https://hardzone.es/noticias/tarjetas-graficas/mod-dlssg-sm86-mejora-dlss-rtx-rtx/",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/mod-dlssg-sm86-mejora-dlss-rtx-rtx/",
+      "titleHash": "ae96e9160d1444ccbc2906805b0e2706",
+      "ts": 1796670355068
+    },
+    {
+      "id": "https://hardzone.es/noticias/procesadores/intel-core-2000hx-raptor-lake-portatiles-gaming/",
+      "url": "https://hardzone.es/noticias/procesadores/intel-core-2000hx-raptor-lake-portatiles-gaming/",
+      "titleHash": "04748d765cbb12d8f08a08998c522954",
+      "ts": 1796670364452
+    },
+    {
+      "id": "https://hardzone.es/noticias/juegos/sony-nintendo-microsoft-ganador-goty/",
+      "url": "https://hardzone.es/noticias/juegos/sony-nintendo-microsoft-ganador-goty/",
+      "titleHash": "4f81313da9101c40d0216730f499f161",
+      "ts": 1796670366522
     }
   ]
 }
