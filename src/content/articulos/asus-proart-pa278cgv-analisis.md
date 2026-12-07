@@ -17,7 +17,6 @@ precio: "390€"
 enlace_afiliado: "https://www.pccomponentes.com/asus-proart-display-pa278cgv-27-led-ips-qhd-144hz-freesync-premium-usb-c"
 tiempo_lectura: "7 min"
 tipo: "analisis"
-borrador: true
 keyword_principal: "ASUS ProArt PA278CGV monitor profesional"
 keywords_secundarias:
   - "monitor QHD DCI-P3 calibrado"
