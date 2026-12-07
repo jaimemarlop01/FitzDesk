@@ -59,24 +59,59 @@ if (mode === '--check') {
 
   // Los cron "schedule" de GitHub Actions llegan a ejecutarse con 1-3 días de retraso
   // (01/12 y 03/12/2026 se saltaron así: el run cayó al día siguiente y no había entrada
-  // para "hoy"). Sin override, se toma la entrada más reciente de los últimos
-  // LOOKBACK_DAYS días que todavía no esté publicada en main (el workflow corre sobre
-  // un checkout de main, así que basta comprobar si existe el .md ya publicado).
+  // para "hoy"). Sin override, se toma la entrada pendiente MÁS ANTIGUA de los últimos
+  // LOOKBACK_DAYS días (así un atraso se recupera en orden y no se pierde la del martes
+  // si el run del jueves llega antes). "Publicada" = existe el .md en main (el workflow
+  // corre sobre un checkout de main) y no lleva borrador: true.
   // Con override se mantiene la coincidencia exacta de fecha.
   const LOOKBACK_DAYS = 3;
+  const ALERT_DAYS    = 14;
+  const daysBefore = (n) => {
+    const d = new Date(`${today}T00:00:00Z`);
+    d.setUTCDate(d.getUTCDate() - n);
+    return d.toISOString().slice(0, 10);
+  };
+  const isPublished = (p) => {
+    const file = path.join(ARTICLES_DIR, `${publishedSlug(p.slug)}.md`);
+    if (!fs.existsSync(file)) return false;
+    return !/^borrador:\s*true\s*$/m.test(fs.readFileSync(file, 'utf8'));
+  };
+
   let entry;
   if (process.env.FECHA_OVERRIDE && process.env.FECHA_OVERRIDE.trim()) {
     entry = entries.find(p => p.fecha === today);
   } else {
-    const from = new Date(`${today}T00:00:00Z`);
-    from.setUTCDate(from.getUTCDate() - LOOKBACK_DAYS);
-    const fromStr = from.toISOString().slice(0, 10);
+    const fromStr = daysBefore(LOOKBACK_DAYS);
     entry = entries
-      .filter(p => p.fecha && p.fecha >= fromStr && p.fecha <= today)
-      .filter(p => !fs.existsSync(path.join(ARTICLES_DIR, `${publishedSlug(p.slug)}.md`)))
-      .sort((a, b) => b.fecha.localeCompare(a.fecha))[0];
+      .filter(p => p.fecha && p.fecha >= fromStr && p.fecha <= today && !isPublished(p))
+      .sort((a, b) => a.fecha.localeCompare(b.fecha))[0];
     if (entry && entry.fecha !== today) {
       console.log(`Run retrasado: publicando la entrada pendiente del ${entry.fecha}`);
+    }
+
+    // Entradas que ya salieron de la ventana sin publicarse: no se publican solas,
+    // pero se avisa a Discord para que no se pierdan en silencio.
+    const lost = entries.filter(p => p.fecha && p.fecha >= daysBefore(ALERT_DAYS)
+      && p.fecha < fromStr && !isPublished(p));
+    if (lost.length) {
+      const list = lost.map(p => `• ${p.fecha} — ${publishedSlug(p.slug)}`).join('\n');
+      console.log(`⚠️ Entradas fuera de la ventana sin publicar:\n${list}`);
+      if (process.env.DISCORD_WEBHOOK_URL) {
+        try {
+          await fetch(process.env.DISCORD_WEBHOOK_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ embeds: [{
+              title: '⚠️ Publicaciones del calendario sin publicar',
+              description: `Superan la ventana automática de ${LOOKBACK_DAYS} días y no se publicarán solas. Lanzar "Publicar automático FitzDesk" con fecha_override:\n${list}`,
+              color: 0xF97316,
+            }] }),
+            signal: AbortSignal.timeout(10000),
+          });
+        } catch (err) {
+          console.log(`No se pudo avisar a Discord: ${err.message}`);
+        }
+      }
     }
   }
 

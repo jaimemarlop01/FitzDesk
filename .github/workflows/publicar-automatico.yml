@@ -21,6 +21,12 @@ permissions:
   contents: write
   actions: write
 
+# Evita que dos runs (programado retrasado + programado/manual) elijan la misma
+# entrada a la vez y el segundo falle al hacer push a main.
+concurrency:
+  group: publicar-automatico
+  cancel-in-progress: false
+
 jobs:
   publicar:
     runs-on: ubuntu-latest
@@ -70,7 +76,8 @@ jobs:
       - name: Comprobar calendario
         id: check
         env:
-          FECHA_OVERRIDE: ${{ inputs.fecha_override }}
+          FECHA_OVERRIDE:      ${{ inputs.fecha_override }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: node fitzdesk-monitor/auto-publisher.js --check
 
       # ── 4. Traer borrador e imagen desde la rama develop ─────────────────────
