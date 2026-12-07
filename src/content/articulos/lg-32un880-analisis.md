@@ -22,6 +22,13 @@ keywords_secundarias:
   - "monitor 4K 32 pulgadas USB-C"
   - "LG Ergo monitor teletrabajo"
   - "monitor brazo ajustable incluido"
+tamano: "32 pulgadas"
+resolucion: "4K UHD (3840×2160), 138 ppi"
+panel: "IPS"
+puertos: "USB-C (DP Alt Mode, 96 W), HDMI 2.0, 2× USB-A 3.0"
+brillo: "350 cd/m²"
+hdr: "95% DCI-P3, calibrado de fábrica (Delta E < 2)"
+usb_c_vatios: "96 W"
 ---
 
 La gama Ergo de LG tiene una propuesta diferencial única en el mercado de monitores: incluir un brazo de soporte de calidad —no un soporte básico de altura ajustable— directamente en la caja, a un precio que con frecuencia es inferior a comprar el monitor base más el brazo por separado. El 32UN880-B lleva este concepto a la pantalla de 32 pulgadas con resolución 4K.

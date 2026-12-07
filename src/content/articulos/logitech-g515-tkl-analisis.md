@@ -22,6 +22,13 @@ keywords_secundarias:
   - "teclado mecánico perfil bajo inalámbrico"
   - "Logitech G515 teletrabajo"
   - "teclado mecánico silencioso multi-dispositivo"
+conectividad: "LIGHTSPEED (receptor USB), Bluetooth y USB-C"
+cable: "Inalámbrico / Con cable"
+switches: "GL de perfil bajo (2,7 mm de recorrido), sin hot-swap"
+formato: "TKL (sin teclado numérico), perfil bajo"
+retroiluminacion: "RGB"
+bateria: "2.000 mAh (hasta 600 h sin RGB, 36 h con RGB)"
+compatible: "Windows / macOS"
 ---
 
 Los teclados mecánicos de perfil bajo son una categoría que Logitech dominó durante años con el G915 TKL (el más caro, con aluminio y todas las prestaciones) pero que dejó sin una opción de precio medio durante demasiado tiempo. El G515 TKL llega a llenar ese hueco: mismos switches GL de perfil bajo, misma conectividad inalámbrica para tres dispositivos, misma autonomía declarada de 600 horas, pero en un cuerpo de plástico y a la mitad del precio.

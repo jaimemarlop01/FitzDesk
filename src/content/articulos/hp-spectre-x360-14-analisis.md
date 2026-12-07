@@ -22,6 +22,12 @@ keywords_secundarias:
   - "portátil convertible premium 2026"
   - "Spectre x360 OLED"
   - "portátil 2 en 1 teclado"
+procesador: "Intel Core Ultra 7 Serie 2 (según configuración)"
+pantalla: "14 pulgadas, OLED táctil 2.8K (2880×1800), 48-120 Hz"
+bateria: "66 Wh"
+peso: "1,4 kg"
+puertos: "2× Thunderbolt 4 / USB4 (40 Gbps)"
+so: "Windows"
 ---
 
 HP lleva más de una década perfeccionando el diseño del Spectre x360, su portátil convertible premium, y en 2026 el modelo de 14 pulgadas es el punto de equilibrio más logrado de la gama: lo suficientemente potente para trabajo intensivo, lo suficientemente ligero para transportar a diario y con una pantalla OLED táctil que soporta tanto el uso con teclado como el modo tableta con el lápiz incluido.

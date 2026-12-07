@@ -22,6 +22,11 @@ keywords_secundarias:
   - "ratón vertical teletrabajo"
   - "ratón ergonómico barato"
   - "Kensington ratón sin cable"
+conectividad: "Receptor USB nano 2.4 GHz (sin Bluetooth)"
+cable: "Inalámbrico"
+dpi: "400-2.400 DPI"
+bateria: "Pila AA (hasta 18 meses)"
+compatible: "Windows / macOS / Linux"
 ---
 
 Los ratones verticales existen para resolver un problema real: la posición supinada de la mano en un ratón plano tradicional rota el antebrazo y genera tensión en la muñeca después de horas de uso continuado. Un ratón vertical coloca la mano en posición de apretón, manteniendo el antebrazo en una posición más neutral. La diferencia es apreciable en unas pocas semanas de uso para quien tiene tendencia al síndrome del túnel carpiano o simplemente nota fatiga en la muñeca después de jornadas largas.

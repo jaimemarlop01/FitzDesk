@@ -24,6 +24,12 @@ keywords_secundarias:
   - "ratón teletrabajo barato"
 fecha_actualizacion: "2026-12-07"
 actualizado: true
+conectividad: "Bluetooth 5.0 (2 dispositivos) + receptor USB nano"
+cable: "Inalámbrico"
+dpi: "1.000-1.600 DPI ajustables"
+bateria: "1 pila AA (hasta 24 meses)"
+peso: "90 g (con pila)"
+compatible: "Windows / macOS / Linux / ChromeOS"
 ---
 > 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 53,99€ en PcComponentes.
 

@@ -24,6 +24,13 @@ keywords_secundarias:
   - "teclado compacto Bluetooth retroiluminación"
 fecha_actualizacion: "2026-12-07"
 actualizado: true
+conectividad: "Logi Bolt (receptor USB) y Bluetooth (3 dispositivos)"
+cable: "Inalámbrico (carga por USB-C)"
+switches: "Membrana de perfil bajo con teclas esféricas"
+formato: "Compacto sin teclado numérico (29,6 cm de ancho), distribución española"
+retroiluminacion: "Adaptativa con sensor de proximidad"
+bateria: "Hasta 10 días con retroiluminación, hasta 5 meses sin ella"
+compatible: "Windows / macOS / iPadOS / Android / ChromeOS"
 ---
 > 📅 **Artículo actualizado en diciembre de 2026**: Precio actualizado a 90,99€ en PcComponentes.
 
@@ -49,7 +56,7 @@ La conectividad incluye Bluetooth para tres dispositivos y el receptor USB Bolt 
 - **Retroiluminación adaptativa**: se activa con la presencia de la mano; extiende la autonomía de forma inteligente
 - **Misma experiencia de escritura que el MX Keys S**: las teclas esféricas de bajo perfil son el punto diferencial de la gama MX
 - **Tres dispositivos**: Bluetooth + Logi Bolt; cambio instantáneo entre ordenadores
-- **USB-C**: recarga estándar; la batería dura entre 5 días (con retroiluminación) y varias semanas (sin ella)
+- **USB-C**: recarga estándar; la batería dura hasta 10 días con retroiluminación y hasta 5 meses sin ella
 
 ## Lo mejorable
 
@@ -77,7 +84,7 @@ La conectividad incluye Bluetooth para tres dispositivos y el receptor USB Bolt 
 | Retroiluminación | Adaptativa | Por zonas |
 | Macroteclas | No | Sí (emojis, dictado) |
 | Precio | ~99€ | ~75€ |
-| Autonomía | 5 días (retroiluminación) | 10 días (retroiluminación) |
+| Autonomía | 10 días (retroiluminación) | 10 días (retroiluminación) |
 
 El MX Keys S es más barato, tiene numpad y teclas extra. El Mini es más pequeño y tiene retroiluminación adaptativa. La elección depende de si el espacio o el teclado completo es más importante para tu caso de uso.
 

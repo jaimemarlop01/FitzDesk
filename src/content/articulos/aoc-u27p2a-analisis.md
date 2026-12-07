@@ -22,6 +22,13 @@ keywords_secundarias:
   - "monitor 4K 27 pulgadas ergonómico"
   - "monitor 4K USB-C barato"
   - "AOC monitor teletrabajo 4K"
+tamano: "27 pulgadas"
+resolucion: "4K UHD (3840×2160)"
+panel: "IPS, 4 ms (GTG)"
+puertos: "USB-C (65 W), DisplayPort 1.2, 2× HDMI 2.0, 4× USB-A 3.2 Gen 1"
+brillo: "350 cd/m²"
+hdr: "108% sRGB"
+usb_c_vatios: "65 W"
 ---
 
 El mercado de monitores 4K de 27 pulgadas tiene dos segmentos claros: por debajo de 300€, donde el soporte suele ser fijo o con ajuste limitado, y por encima de 350€, donde las opciones ergonómicas son más habituales. El AOC U27P2A es una excepción a esa norma: ofrece soporte con ajuste completo de altura (150 mm), inclinación, pivote y giro a un precio que raramente supera los 280€.

@@ -22,6 +22,12 @@ keywords_secundarias:
   - "portátil pantalla OLED 2K"
   - "IdeaPad 5 Pro Ryzen"
   - "portátil 14 pulgadas 2026"
+procesador: "AMD Ryzen 7 serie 7000 u 8000 (según configuración)"
+ram: "16 GB LPDDR5"
+almacenamiento: "512 GB SSD NVMe"
+pantalla: "14 pulgadas, OLED 2.8K (2880×1800), 90 Hz"
+bateria: "70 Wh"
+peso: "1,4 kg"
 ---
 
 Lenovo tiene en la gama IdeaPad 5 Pro una propuesta que hace algo difícil en el segmento de consumo: ofrecer una pantalla OLED de alta densidad a un precio que queda claramente por debajo de los 700€ en sus configuraciones de entrada. El IdeaPad 5 Pro 14 llega con una pantalla de 2.8K (2880×1800) y 90 Hz sobre panel OLED, un dato que en 2026 todavía sorprende en un equipo de este precio.

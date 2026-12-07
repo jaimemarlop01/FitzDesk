@@ -22,6 +22,13 @@ keywords_secundarias:
   - "teclado mecánico hot-swap Bluetooth"
   - "Keychron full size inalámbrico"
   - "teclado mecánico teletrabajo gama media"
+conectividad: "Bluetooth 5.1 (3 dispositivos) / USB-C"
+cable: "Inalámbrico / Con cable"
+switches: "Gateron hot-swap de 5 pines (Red / Brown / Blue)"
+formato: "Completo con teclado numérico, distribución ISO"
+retroiluminacion: "Por tecla"
+bateria: "4.000 mAh (100-300 h según switch y retroiluminación)"
+compatible: "Windows / macOS (conmutador físico)"
 ---
 
 Keychron tiene en el catálogo una gama B —pensada para el entorno de oficina y teletrabajo más que para el entusiasta del teclado mecánico— que ofrece hot-swap, Bluetooth y buena construcción a un precio más contenido que los modelos K Pro o Q. El B6 Pro lleva ese enfoque al formato full size con teclado numérico, que es lo que muchos usuarios de hoja de cálculo y contabilidad necesitan y que la mayoría de los mecánicos hot-swap inalámbricos ignoran.
