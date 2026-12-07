@@ -102,6 +102,13 @@ jobs:
             echo "    El paso --process detectará esto y enviará notificación a Discord"
           fi
 
+          # La miniatura (imagen_thumb) también vive en develop; sin ella las tarjetas salen sin imagen
+          THUMB_FILE="${IMAGE_FILE%.webp}-thumb.webp"
+          if git cat-file -e "origin/develop:${THUMB_FILE}" 2>/dev/null; then
+            git checkout origin/develop -- "$THUMB_FILE"
+            echo "Miniatura obtenida: $THUMB_FILE"
+          fi
+
       # ── 5. Editar frontmatter y renombrar el archivo ─────────────────────────
       - name: Procesar borrador
         id: process
@@ -133,6 +140,8 @@ jobs:
           fi
 
           [ -f "$IMG_FILE" ] && git add "$IMG_FILE"
+          THUMB_FILE="${IMG_FILE%.webp}-thumb.webp"
+          [ -f "$THUMB_FILE" ] && git add "$THUMB_FILE"
 
           git commit -m "feat: publicar $TITULO"
           git push origin main
