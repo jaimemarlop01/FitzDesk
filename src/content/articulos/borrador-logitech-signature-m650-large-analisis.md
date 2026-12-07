@@ -17,6 +17,11 @@ precio: "40,99€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=logitech+signature+m650+large"
 tiempo_lectura: "5 min"
 tipo: "analisis"
+conectividad: "Logi Bolt (receptor USB) y Bluetooth"
+cable: "Inalámbrico"
+dpi: "400-4.000 DPI (ajustable por software)"
+bateria: "1 pila AA (hasta 24 meses)"
+peso: "101 g"
 borrador: true
 keyword_principal: "Logitech Signature M650 L ratón manos grandes"
 keywords_secundarias:
@@ -25,7 +30,7 @@ keywords_secundarias:
   - "ratón teletrabajo mano grande"
 ---
 
-El Logitech Signature M650 es uno de los ratones de teletrabajo más valorados de FitzDesk (analizado con 8.5/10), pero tiene una limitación: está diseñado para manos de hasta 18-19 cm de longitud. Para manos más grandes, el agarre queda inestable y la curvatura no es óptima. El M650 L (Large) resuelve exactamente este problema: el mismo ratón, el mismo precio, en un cuerpo un 12% más grande que se adapta correctamente a manos de 19 cm o más.
+El Logitech Signature M650 es uno de los ratones de teletrabajo más valorados de FitzDesk (analizado con 7.8/10), pero tiene una limitación: está diseñado para manos de hasta 18-19 cm de longitud. Para manos más grandes, el agarre queda inestable y la curvatura no es óptima. El M650 L (Large) resuelve exactamente este problema: el mismo ratón, el mismo precio, en un cuerpo un 12% más grande que se adapta correctamente a manos de 19 cm o más.
 
 Si ya conoces el M650 y tu mano supera esa medida, el M650 L es la versión correcta para ti.
 
