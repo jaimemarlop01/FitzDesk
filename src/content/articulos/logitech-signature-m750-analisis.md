@@ -29,7 +29,7 @@ bateria: "1 pila AA (hasta 24 meses)"
 peso: "101 g"
 ---
 
-El Logitech Signature M750 ocupa el espacio entre el Signature M650 (analizado en FitzDesk con 8.5/10) y el MX Anywhere 3S en el catálogo de Logitech: más grande que el M650 para manos medianas-grandes, con SmartWheel de desplazamiento rápido, y en el mismo rango de precio que su hermano pequeño.
+El Logitech Signature M750 ocupa el espacio entre el Signature M650 (analizado en FitzDesk con 7.8/10) y el MX Anywhere 3S en el catálogo de Logitech: más grande que el M650 para manos medianas-grandes, con SmartWheel de desplazamiento rápido, y en el mismo rango de precio que su hermano pequeño.
 
 Para quien el M650 le quedaba corto de tamaño pero no quería pagar los 60€ del MX Anywhere 3S, el M750 es el punto intermedio más lógico de la gama.
 

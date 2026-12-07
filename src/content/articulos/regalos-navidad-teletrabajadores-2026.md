@@ -39,16 +39,13 @@ Un cable USB-C de carga rápida (USB 3.2 Gen 2 con Power Delivery) es uno de los
 ## 30-60€ — el rango donde el salto de calidad es mayor
 
 **Logitech Signature M650 — ~35€**
-El ratón silencioso multi-dispositivo con SmartWheel que FitzDesk analiza con 8.5/10. Para alguien que trabaja con el ratón muchas horas al día, el salto desde un ratón genérico de 15€ es inmediato y duradero.
+El ratón silencioso multi-dispositivo con SmartWheel que FitzDesk analiza con 7.8/10. Para alguien que trabaja con el ratón muchas horas al día, el salto desde un ratón genérico de 15€ es inmediato y duradero.
 
 **Logitech Signature M750 — ~45€**
 La versión grande del M650 para manos más grandes. Mismo SmartWheel, mismo silencio, más tamaño.
 
 **Logitech MX Keys Mini — ~99€** (ver sección siguiente)
 Si el presupuesto llega, este teclado de membrana premium es uno de los regalos más completos de la categoría.
-
-**BenQ ScreenBar (modelo estándar) — ~65€**
-La barra de luz para monitor sin reflejos en pantalla. Para alguien que trabaja muchas horas con la pantalla, es uno de los accesorios que más diferencia hace en la fatiga visual. La versión Plus (con mando inalámbrico) está en los 129€.
 
 ---
 
@@ -66,6 +63,9 @@ Para quien ya quiere dar el salto a los mecánicos. Formato 75%, hot-swap, Bluet
 **Jabra Evolve2 30 SE — ~80-90€**
 Auriculares con cable certificados para videollamadas (UC/Teams). Para quien pasa horas en reuniones, la diferencia respecto a los auriculares de botón del móvil es notable. Analizado en FitzDesk con 8.5/10.
 
+**BenQ ScreenBar (modelo estándar) — ~99€**
+La barra de luz para monitor sin reflejos en pantalla. Para alguien que trabaja muchas horas con la pantalla, es uno de los accesorios que más diferencia hace en la fatiga visual. La versión Plus, con mando de sobremesa, ronda los 129€.
+
 ---
 
 ## 120-300€ — el setup completo
@@ -77,7 +77,7 @@ El ratón de productividad más completo del mercado. Scrolling magnético MagSp
 Un monitor externo es el upgrade más grande que puede tener el setup de alguien que trabaja solo con el portátil. El LG 27UP850N-W (analizado en FitzDesk con 9.1/10) y el AOC Q27P3CV (9.0/10) son las referencias de la categoría. El presupuesto para un buen monitor está entre 300 y 450€.
 
 **BenQ ScreenBar Plus — ~129€**
-Si ya tienen la iluminación básica cubierta, la versión Plus con mando inalámbrico es el upgrade natural.
+Si ya tienen la iluminación básica cubierta, la versión Plus con mando de sobremesa es el upgrade natural.
 
 ---
 
