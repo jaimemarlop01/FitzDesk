@@ -22,7 +22,6 @@ cable: "Inalámbrico"
 dpi: "400-4.000 DPI (ajustable por software)"
 bateria: "1 pila AA (hasta 24 meses)"
 peso: "101 g"
-borrador: true
 keyword_principal: "Logitech Signature M650 L ratón manos grandes"
 keywords_secundarias:
   - "ratón inalámbrico silencioso manos grandes"
