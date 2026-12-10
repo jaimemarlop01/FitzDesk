@@ -24,7 +24,6 @@ bateria: "4.000 mAh (hasta 760 h sin retroiluminación)"
 compatible: "macOS / Windows / Linux"
 tiempo_lectura: "6 min"
 tipo: "analisis"
-borrador: true
 keyword_principal: "Keychron K8 Ultra teclado mecánico TKL"
 keywords_secundarias:
   - "teclado mecánico TKL inalámbrico aluminio"
