@@ -17,7 +17,6 @@ precio: "269€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=dell+s2725dc"
 tiempo_lectura: "5 min"
 tipo: "analisis"
-borrador: true
 keyword_principal: "Dell S2725DC monitor QHD USB-C"
 keywords_secundarias:
   - "monitor QHD 27 pulgadas USB-C 144 Hz"
