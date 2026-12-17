@@ -17,7 +17,6 @@ precio: "89,99€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=logitech+signature+slim+mk950"
 tiempo_lectura: "5 min"
 tipo: "analisis"
-borrador: true
 keyword_principal: "Logitech Signature Slim MK950"
 keywords_secundarias:
   - "combo teclado ratón inalámbrico teletrabajo"
