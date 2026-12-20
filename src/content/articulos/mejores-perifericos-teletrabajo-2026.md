@@ -7,7 +7,6 @@ descripcion: "Resumen anual de los mejores ratones, teclados, monitores y acceso
 imagen: "/images/articulos/mejores-perifericos-teletrabajo-2026.webp"
 imagen_thumb: "/images/articulos/mejores-perifericos-teletrabajo-2026-thumb.webp"
 tipo: "guia"
-borrador: true
 keyword_principal: "mejores periféricos teletrabajo 2026"
 keywords_secundarias:
   - "mejor ratón teletrabajo 2026"
