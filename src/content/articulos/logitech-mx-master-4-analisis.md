@@ -17,7 +17,6 @@ precio: "120€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=logitech+mx+master+4"
 tiempo_lectura: "7 min"
 tipo: "analisis"
-borrador: true
 keyword_principal: "Logitech MX Master 4 ratón productividad"
 keywords_secundarias:
   - "ratón con respuesta háptica"
