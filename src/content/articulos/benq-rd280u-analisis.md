@@ -17,7 +17,6 @@ precio: "599€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=benq+rd280u"
 tiempo_lectura: "7 min"
 tipo: "analisis"
-borrador: true
 keyword_principal: "monitor para programar BenQ RD280U"
 keywords_secundarias:
   - "monitor 3:2 programación"
