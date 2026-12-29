@@ -1,192 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://www.xataka.com/magnet/jose-antonio-marina-filosofo-87-anos-mayor-error-ha-sido-decirles-a-jovenes-que-solo-importa-su-felicidad",
-      "url": "https://www.xataka.com/magnet/jose-antonio-marina-filosofo-87-anos-mayor-error-ha-sido-decirles-a-jovenes-que-solo-importa-su-felicidad",
-      "titleHash": "565db8d71ff32eacf65976f7b75a9c17",
-      "ts": 1797297950384
-    },
-    {
-      "id": "https://hardzone.es/noticias/perifericos/adios-ronquidos-auriculares-ia-detectan-silencian-automaticamente/",
-      "url": "https://hardzone.es/noticias/perifericos/adios-ronquidos-auriculares-ia-detectan-silencian-automaticamente/",
-      "titleHash": "3923ed12439aaffea90d63209d720699",
-      "ts": 1797297951866
-    },
-    {
-      "id": "https://hardzone.es/noticias/juegos/terror-regresa-until-dawn-2-nuevo-gameplay-banda-sonora-blanck-mass/",
-      "url": "https://hardzone.es/noticias/juegos/terror-regresa-until-dawn-2-nuevo-gameplay-banda-sonora-blanck-mass/",
-      "titleHash": "ea564cf3f38701cae0d9fe9848edeef9",
-      "ts": 1797297951872
-    },
-    {
-      "id": "https://hardzone.es/noticias/componentes/corsair-ofertas-descuentos-navidad-2026/",
-      "url": "https://hardzone.es/noticias/componentes/corsair-ofertas-descuentos-navidad-2026/",
-      "titleHash": "74b68d7121a104aebf1a47da77ee6f0f",
-      "ts": 1797297951882
-    },
-    {
-      "id": "https://hardzone.es/noticias/perifericos/ssd-12-anos-uso-sigue-100-vida/",
-      "url": "https://hardzone.es/noticias/perifericos/ssd-12-anos-uso-sigue-100-vida/",
-      "titleHash": "62ccf62afdc7b51f55350ddb0564d4c6",
-      "ts": 1797297951888
-    },
-    {
-      "id": "https://hardzone.es/noticias/juegos/lords-of-the-fallen-2-duplica-reservas-expansion-2028/",
-      "url": "https://hardzone.es/noticias/juegos/lords-of-the-fallen-2-duplica-reservas-expansion-2028/",
-      "titleHash": "2efb979a8f8a01dd7025b63d5cf4116f",
-      "ts": 1797297951892
-    },
-    {
-      "id": "https://hardzone.es/noticias/juegos/filtrado-listado-juegos-epic-games-navidad-2026/",
-      "url": "https://hardzone.es/noticias/juegos/filtrado-listado-juegos-epic-games-navidad-2026/",
-      "titleHash": "29f261e953e2d7ae520673782d71f148",
-      "ts": 1797297951898
-    },
-    {
-      "id": "https://hardzone.es/ofertas/mix/seleccion-productos-trust-navidad-2026/",
-      "url": "https://hardzone.es/ofertas/mix/seleccion-productos-trust-navidad-2026/",
-      "titleHash": "85ed11d6f1d4109260d85de781983691",
-      "ts": 1797297951908
-    },
-    {
-      "id": "https://hardzone.es/noticias/componentes/ssd-precio-2027-memoria-nand-cae-ssd/",
-      "url": "https://hardzone.es/noticias/componentes/ssd-precio-2027-memoria-nand-cae-ssd/",
-      "titleHash": "85f0176e8b8de254cb42f5f26e7c39fe",
-      "ts": 1797297951911
-    },
-    {
-      "id": "https://hardzone.es/noticias/tarjetas-graficas/como-conseguir-nvidia-rtx-5080-gratis-zotac-sortea-navidad/",
-      "url": "https://hardzone.es/noticias/tarjetas-graficas/como-conseguir-nvidia-rtx-5080-gratis-zotac-sortea-navidad/",
-      "titleHash": "e58aefcf272426c7dd1f573f05471ef7",
-      "ts": 1797297951922
-    },
-    {
-      "id": "https://hardzone.es/reviews/auriculares/razer-blackshark-v3-pro-2/",
-      "url": "https://hardzone.es/reviews/auriculares/razer-blackshark-v3-pro-2/",
-      "titleHash": "2e71384a3d22a75d067e32e950248207",
-      "ts": 1797297951932
-    },
-    {
-      "id": "https://hardzone.es/noticias/procesadores/intel-core-ultra-9-4970k-bfc-geekbench-7-nova-lake-s/",
-      "url": "https://hardzone.es/noticias/procesadores/intel-core-ultra-9-4970k-bfc-geekbench-7-nova-lake-s/",
-      "titleHash": "3fd5342e95b57df5b437302766700b8f",
-      "ts": 1797297951942
-    },
-    {
-      "id": "https://hardzone.es/noticias/tarjetas-graficas/formula-gpu-simulaciones-aerodinamicas-cfd-2028/",
-      "url": "https://hardzone.es/noticias/tarjetas-graficas/formula-gpu-simulaciones-aerodinamicas-cfd-2028/",
-      "titleHash": "3ef78ea37e5ab2c1f58990a893242fa5",
-      "ts": 1797297951958
-    },
-    {
-      "id": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
-      "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
-      "titleHash": "d280ffdbe6751f294aea49fbe86942cc",
-      "ts": 1797387249151
-    },
-    {
-      "id": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
-      "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
-      "titleHash": "69144b98f2d98e938196496d0fe363c0",
-      "ts": 1797387249152
-    },
-    {
-      "id": "https://www.xataka.com/energia/cnmc-lanza-su-comparador-tarifas-electricas-para-moviles-asi-puedes-saber-estas-pagando-luz-gas",
-      "url": "https://www.xataka.com/energia/cnmc-lanza-su-comparador-tarifas-electricas-para-moviles-asi-puedes-saber-estas-pagando-luz-gas",
-      "titleHash": "124c06e7ea12e3cbe5339c5f320a4b9c",
-      "ts": 1797387249160
-    },
-    {
-      "id": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
-      "url": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
-      "titleHash": "d66f768c51e3602a77658a43d6006375",
-      "ts": 1797387249163
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
-      "url": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
-      "titleHash": "c533e7f6bea06aaebd22d05b701df7fa",
-      "ts": 1797387249165
-    },
-    {
-      "id": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
-      "url": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
-      "titleHash": "8456b7d8656ca1a75c9d16bd16f2b7bb",
-      "ts": 1797387249166
-    },
-    {
-      "id": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
-      "url": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
-      "titleHash": "f732fb9c863b90d22c073fc038253542",
-      "ts": 1797387249167
-    },
-    {
-      "id": "https://www.xataka.com/medicina-y-salud/apple-se-ha-subido-a-ola-longevidad-ios-27-3-te-calcula-edad-biologica",
-      "url": "https://www.xataka.com/medicina-y-salud/apple-se-ha-subido-a-ola-longevidad-ios-27-3-te-calcula-edad-biologica",
-      "titleHash": "e37794686bdf3b115b63bfa2e3bc47c2",
-      "ts": 1797387249169
-    },
-    {
-      "id": "https://www.xataka.com/legislacion-y-derechos/proton-vpn-recurre-a-justicia-bloqueos-laliga-juez-le-responde-que-acate-puedan-contener-errores",
-      "url": "https://www.xataka.com/legislacion-y-derechos/proton-vpn-recurre-a-justicia-bloqueos-laliga-juez-le-responde-que-acate-puedan-contener-errores",
-      "titleHash": "6d2ca29f02a62d15e288ace3af88af1a",
-      "ts": 1797387249170
-    },
-    {
-      "id": "https://www.xataka.com/ecologia-y-naturaleza/borrasca-potente-llega-a-espana-este-fin-semana-frio-polar-lluvias-intensas-30-cm-nieve-montana",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/borrasca-potente-llega-a-espana-este-fin-semana-frio-polar-lluvias-intensas-30-cm-nieve-montana",
-      "titleHash": "d50724b59bf4e001b4d1e2143fc18eac",
-      "ts": 1797387249172
-    },
-    {
-      "id": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
-      "url": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
-      "titleHash": "08c3afef257bee9f92367e5e9c9ad456",
-      "ts": 1797387249173
-    },
-    {
-      "id": "https://www.xataka.com/seleccion/mejores-chollos-amazon-hoy-15-diciembre",
-      "url": "https://www.xataka.com/seleccion/mejores-chollos-amazon-hoy-15-diciembre",
-      "titleHash": "b296e79c59b9b410d6735db16f64e224",
-      "ts": 1797387249174
-    },
-    {
-      "id": "https://www.xataka.com/opinion/a-favor-que-nuevos-billetes-euro-sean-pajaros",
-      "url": "https://www.xataka.com/opinion/a-favor-que-nuevos-billetes-euro-sean-pajaros",
-      "titleHash": "35c995871f846a42c8b3e7c1ce7ae795",
-      "ts": 1797387249175
-    },
-    {
-      "id": "https://www.xataka.com/opinion/que-nuevos-billetes-euro-sean-pajaros",
-      "url": "https://www.xataka.com/opinion/que-nuevos-billetes-euro-sean-pajaros",
-      "titleHash": "94dea75f51d786fcde7eb66b6d6819e6",
-      "ts": 1797387249176
-    },
-    {
-      "id": "https://www.xataka.com/espacio/spacex-ha-anunciado-fecha-vuelo-16-starship-sera-pronto",
-      "url": "https://www.xataka.com/espacio/spacex-ha-anunciado-fecha-vuelo-16-starship-sera-pronto",
-      "titleHash": "b5511c2094b753e0871f02c63ea98b1c",
-      "ts": 1797387249178
-    },
-    {
-      "id": "https://www.xataka.com/ecologia-y-naturaleza/cada-diciembre-compramos-cantidad-que-resto-meses-pagamos-18-9-asi-funciona-sobrecoste-cesta-compra",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/cada-diciembre-compramos-cantidad-que-resto-meses-pagamos-18-9-asi-funciona-sobrecoste-cesta-compra",
-      "titleHash": "5e10f21a8775779d03b25013601ebf71",
-      "ts": 1797387249179
-    },
-    {
-      "id": "https://www.xataka.com/magnet/reino-unido-ha-tardado-casi-mil-anos-querer-prohibir-arma-que-mato-a-uno-sus-reyes-emblematicos-ballesta",
-      "url": "https://www.xataka.com/magnet/reino-unido-ha-tardado-casi-mil-anos-querer-prohibir-arma-que-mato-a-uno-sus-reyes-emblematicos-ballesta",
-      "titleHash": "ddea68c5cf93a925293011e011449a1f",
-      "ts": 1797387249180
-    },
-    {
-      "id": "https://www.xataka.com/movilidad/transportes-estudia-llevar-ave-madrid-barcelona-a-teruel-promesa-2005",
-      "url": "https://www.xataka.com/movilidad/transportes-estudia-llevar-ave-madrid-barcelona-a-teruel-promesa-2005",
-      "titleHash": "41011605e73e9e312c8c0de8639869ef",
-      "ts": 1797387249182
-    },
-    {
       "id": "https://www.xataka.com/seleccion/action-vende-pack-barato-tres-enchufes-mando-a-distancia-para-encender-luces-levantarte",
       "url": "https://www.xataka.com/seleccion/action-vende-pack-barato-tres-enchufes-mando-a-distancia-para-encender-luces-levantarte",
       "titleHash": "3a73bf50b08bd08a201d64281ae1c584",
@@ -2999,6 +2813,192 @@
       "url": "https://hardzone.es/noticias/juegos/baldurs-gate-motor-infinity-rol-dungeons-dragons/",
       "titleHash": "3094e2404935c729f40669efae2a65d4",
       "ts": 1798475194708
+    },
+    {
+      "id": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
+      "url": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
+      "titleHash": "2c9b1c8d646a9815add080713504468c",
+      "ts": 1798556117640
+    },
+    {
+      "id": "https://www.xataka.com/router/app-digi-gana-dos-funciones-para-router-reinicio-a-distancia-optimizacion-canales-wi-fi",
+      "url": "https://www.xataka.com/router/app-digi-gana-dos-funciones-para-router-reinicio-a-distancia-optimizacion-canales-wi-fi",
+      "titleHash": "03189ce6997781f5ac323e81d4db13a5",
+      "ts": 1798556117642
+    },
+    {
+      "id": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+      "url": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+      "titleHash": "5ab28bca50af04f634c511561aa9d462",
+      "ts": 1798556117642
+    },
+    {
+      "id": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+      "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+      "titleHash": "1586daefd1912264322c55231329a5c2",
+      "ts": 1798556117643
+    },
+    {
+      "id": "https://www.xataka.com/investigacion/siempre-hemos-creido-que-tiempo-pasa-rapido-al-hacernos-mayores-ciencia-cree-que-hay-otras-razones",
+      "url": "https://www.xataka.com/investigacion/siempre-hemos-creido-que-tiempo-pasa-rapido-al-hacernos-mayores-ciencia-cree-que-hay-otras-razones",
+      "titleHash": "082288c6f634bf0e577f56cdc2fbe39f",
+      "ts": 1798556117644
+    },
+    {
+      "id": "https://www.xataka.com/movilidad/ley-permite-expertos-avalan-puedes-instalar-camara-seguridad-plaza-garaje-se-aprueba-junta",
+      "url": "https://www.xataka.com/movilidad/ley-permite-expertos-avalan-puedes-instalar-camara-seguridad-plaza-garaje-se-aprueba-junta",
+      "titleHash": "aa538a641cb816ddd5908a293095a878",
+      "ts": 1798556117644
+    },
+    {
+      "id": "https://www.xataka.com/ordenadores/huawei-busca-su-propia-formula-macbook-neo-objetivo-sacar-a-harmonyos-pc-nicho-china",
+      "url": "https://www.xataka.com/ordenadores/huawei-busca-su-propia-formula-macbook-neo-objetivo-sacar-a-harmonyos-pc-nicho-china",
+      "titleHash": "2111db1024acea28d2e1ef743688d84a",
+      "ts": 1798556117645
+    },
+    {
+      "id": "https://www.xataka.com/magnet/juan-roig-presidente-mercadona-tener-beneficios-indispensable-para-empresario-no-puede-ser-su-principal-proposito-no-sano",
+      "url": "https://www.xataka.com/magnet/juan-roig-presidente-mercadona-tener-beneficios-indispensable-para-empresario-no-puede-ser-su-principal-proposito-no-sano",
+      "titleHash": "edfe26c5f3c6a85d727143de4bfd5dd9",
+      "ts": 1798556117646
+    },
+    {
+      "id": "https://www.xataka.com/movilidad/vecinos-a-5-se-prometian-muy-felices-su-nuevo-tunel-que-llegaron-atascos-kilometricos-plenas-vacaciones",
+      "url": "https://www.xataka.com/movilidad/vecinos-a-5-se-prometian-muy-felices-su-nuevo-tunel-que-llegaron-atascos-kilometricos-plenas-vacaciones",
+      "titleHash": "990caac7297b72ab7ef07b718599a3db",
+      "ts": 1798556117647
+    },
+    {
+      "id": "https://www.xataka.com/moviles/ejemplo-claro-como-ram-ha-encarecido-moviles-nos-trae-nothing",
+      "url": "https://www.xataka.com/moviles/ejemplo-claro-como-ram-ha-encarecido-moviles-nos-trae-nothing",
+      "titleHash": "37c2018458dff741f1f250225fa1fd5d",
+      "ts": 1798556117648
+    },
+    {
+      "id": "https://www.xataka.com/perifericos/samsung-tiene-listo-primer-panel-qd-oled-1-100-hz-reto-sera-encontrar-pc-capaz-aprovecharlo",
+      "url": "https://www.xataka.com/perifericos/samsung-tiene-listo-primer-panel-qd-oled-1-100-hz-reto-sera-encontrar-pc-capaz-aprovecharlo",
+      "titleHash": "f8f2cb3aa6e222ea2656189688d2cc80",
+      "ts": 1798556124822
+    },
+    {
+      "id": "https://www.xataka.com/magnet/plena-fiebre-turron-hay-producto-que-se-esta-comiendo-mercado-navideno-espana-marca-blanca",
+      "url": "https://www.xataka.com/magnet/plena-fiebre-turron-hay-producto-que-se-esta-comiendo-mercado-navideno-espana-marca-blanca",
+      "titleHash": "930704ceb8633df990c4b28fee56c282",
+      "ts": 1798556126681
+    },
+    {
+      "id": "https://www.xataka.com/magnet/zazie-todd-psicologa-animal-petardos-dificil-calmar-miedo-tu-perro-eso-no-significa-que-debas-ignorarlo",
+      "url": "https://www.xataka.com/magnet/zazie-todd-psicologa-animal-petardos-dificil-calmar-miedo-tu-perro-eso-no-significa-que-debas-ignorarlo",
+      "titleHash": "931e9a774432f5be576401fdbf9f175c",
+      "ts": 1798556126683
+    },
+    {
+      "id": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+      "titleHash": "2586bbf4fa29e72f5c107cb441a29007",
+      "ts": 1798556126683
+    },
+    {
+      "id": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
+      "url": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
+      "titleHash": "4e7681fb5f7ccb6de99958548fb83f7f",
+      "ts": 1798556126684
+    },
+    {
+      "id": "https://www.xataka.com/investigacion/agujero-capa-ozono-ha-crecido-27-3-millones-km2-2026-ha-sido-uno-mayores-casi-medio-siglo",
+      "url": "https://www.xataka.com/investigacion/agujero-capa-ozono-ha-crecido-27-3-millones-km2-2026-ha-sido-uno-mayores-casi-medio-siglo",
+      "titleHash": "0f3341d1389c10710e2dc0a0ec9d5563",
+      "ts": 1798556126686
+    },
+    {
+      "id": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios",
+      "url": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios",
+      "titleHash": "44c9bc0be64f5dce6f2b3e11183f843a",
+      "ts": 1798556126687
+    },
+    {
+      "id": "https://www.xataka.com/medicina-y-salud/llevas-tres-semanas-tosiendo-test-gripe-covid-da-negativo-datos-explican-que-nos-esta-pasando-esta-navidad",
+      "url": "https://www.xataka.com/medicina-y-salud/llevas-tres-semanas-tosiendo-test-gripe-covid-da-negativo-datos-explican-que-nos-esta-pasando-esta-navidad",
+      "titleHash": "1f51084c9e798d94763b7e678bb85374",
+      "ts": 1798556126688
+    },
+    {
+      "id": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
+      "url": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
+      "titleHash": "e3a85eb16385a741123ad589b34556ad",
+      "ts": 1798556126689
+    },
+    {
+      "id": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
+      "url": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
+      "titleHash": "4a6fe0437cf954541fe7119fa24482c5",
+      "ts": 1798556126689
+    },
+    {
+      "id": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "titleHash": "ff7774a3b8895785ba487e71a515ef45",
+      "ts": 1798556126690
+    },
+    {
+      "id": "https://www.xataka.com/libros-electronicos/bookedos-quiere-arreglar-android-pantallas-tinta-electronica-sistema-basado-android-17-google",
+      "url": "https://www.xataka.com/libros-electronicos/bookedos-quiere-arreglar-android-pantallas-tinta-electronica-sistema-basado-android-17-google",
+      "titleHash": "b32827854654648869542a9ecae9293f",
+      "ts": 1798556126692
+    },
+    {
+      "id": "https://hardzone.es/noticias/equipos/portatil-gram-pro-2027-rtx-5060/",
+      "url": "https://hardzone.es/noticias/equipos/portatil-gram-pro-2027-rtx-5060/",
+      "titleHash": "4fa0956423858394c2e60f7eb8cc75d7",
+      "ts": 1798556128057
+    },
+    {
+      "id": "https://hardzone.es/noticias/juegos/game-boy-advance-ejecutar-super-mario-64-sin-emuladores/",
+      "url": "https://hardzone.es/noticias/juegos/game-boy-advance-ejecutar-super-mario-64-sin-emuladores/",
+      "titleHash": "ba2dc2bb75dc70afab2a41825cf5c58a",
+      "ts": 1798556128058
+    },
+    {
+      "id": "https://hardzone.es/noticias/tarjetas-graficas/intel-abandona-graficas-arc-druid-filtracion/",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/intel-abandona-graficas-arc-druid-filtracion/",
+      "titleHash": "7b063e8cfd41dd216af79cb778289a26",
+      "ts": 1798556128059
+    },
+    {
+      "id": "https://hardzone.es/noticias/equipos/asrock-deskmeet-x600-steamos-radeon-9060-xt-16-gb/",
+      "url": "https://hardzone.es/noticias/equipos/asrock-deskmeet-x600-steamos-radeon-9060-xt-16-gb/",
+      "titleHash": "df5edb1262df84dc7b4a11e97bee048a",
+      "ts": 1798556128059
+    },
+    {
+      "id": "https://hardzone.es/noticias/perifericos/ssd-lexar-menos-4-mm-1-tb-capacidad/",
+      "url": "https://hardzone.es/noticias/perifericos/ssd-lexar-menos-4-mm-1-tb-capacidad/",
+      "titleHash": "9e551fb487802586782d664685f91e4a",
+      "ts": 1798556128060
+    },
+    {
+      "id": "https://hardzone.es/noticias/juegos/ghost-yotei-pc-mod-dlss-ray-tracing/",
+      "url": "https://hardzone.es/noticias/juegos/ghost-yotei-pc-mod-dlss-ray-tracing/",
+      "titleHash": "b86f29340ca4ebe85112619be9b30b38",
+      "ts": 1798556128061
+    },
+    {
+      "id": "https://hardzone.es/noticias/equipos/ps5-sony-caja-tirar-devolverla/",
+      "url": "https://hardzone.es/noticias/equipos/ps5-sony-caja-tirar-devolverla/",
+      "titleHash": "8063f98400b270e942f6a38288ba9990",
+      "ts": 1798556128062
+    },
+    {
+      "id": "https://hardzone.es/noticias/juegos/all-passengers-buckle-up-300000-usuarios-simultaneos/",
+      "url": "https://hardzone.es/noticias/juegos/all-passengers-buckle-up-300000-usuarios-simultaneos/",
+      "titleHash": "9f3d12fbbcbf278c01ed5e42ad4ceeef",
+      "ts": 1798556128064
+    },
+    {
+      "id": "https://hardzone.es/noticias/equipos/convierte-game-boy-ipod-cartucho-escuchar-musica/",
+      "url": "https://hardzone.es/noticias/equipos/convierte-game-boy-ipod-cartucho-escuchar-musica/",
+      "titleHash": "bdd9f0a189d79537f995b1c0c868211e",
+      "ts": 1798556128065
     }
   ]
 }
