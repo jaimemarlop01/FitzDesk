@@ -17,7 +17,6 @@ precio: "69,99€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=logitech+wave+keys"
 tiempo_lectura: "6 min"
 tipo: "analisis"
-borrador: true
 keyword_principal: "Logitech Wave Keys teclado ergonómico"
 keywords_secundarias:
   - "teclado ergonómico inalámbrico teletrabajo"
