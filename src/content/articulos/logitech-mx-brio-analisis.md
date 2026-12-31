@@ -17,7 +17,6 @@ precio: "189,50€"
 enlace_afiliado: "https://www.pccomponentes.com/buscar/?query=logitech+mx+brio"
 tiempo_lectura: "7 min"
 tipo: "analisis"
-borrador: true
 keyword_principal: "Logitech MX Brio webcam 4K"
 keywords_secundarias:
   - "webcam 4K teletrabajo"
