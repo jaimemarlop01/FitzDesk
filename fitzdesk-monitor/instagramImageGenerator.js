@@ -278,8 +278,8 @@ async function getGuideCarouselContent({ data, content }) {
     typeof data.instagram_veredicto === 'string' && data.instagram_veredicto.trim()
   ) {
     return {
-      slide2: { titulo: data.instagram_slide2_titulo.trim(), items: data.instagram_slide2_items, kind: 'pro' },
-      slide3: { titulo: data.instagram_slide3_titulo.trim(), items: data.instagram_slide3_items, kind: 'pro' },
+      slide2: { heading: data.instagram_slide2_titulo.trim(), headingColor: '#F97316', icon: '✅', items: data.instagram_slide2_items.slice(0, 4) },
+      slide3: { heading: data.instagram_slide3_titulo.trim(), headingColor: '#FFFFFF', icon: '💡', items: data.instagram_slide3_items.slice(0, 4) },
       veredicto: data.instagram_veredicto.trim(),
     };
   }
